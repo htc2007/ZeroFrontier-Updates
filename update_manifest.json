@@ -2,10 +2,10 @@
   "versionCode": 20308,
   "versionName": "2.3.8",
   "force": false,
-  "notes": "在线更新功能测试版（第二轮构建）：清单走 jsDelivr，下载走 GitHub 加速镜像（ghfast.top）；双端验证检查更新、更新动画、下载进度、SHA256 校验与安装。",
-  "windowsUrl": "http://127.0.0.1:8123/ZeroFrontier_Setup_2.3.8.exe",
-  "androidUrl": "http://127.0.0.1:8123/ZeroFrontier_2.3.8.apk",
-  "windowsSha256": "b0fa6b99125520f3d2e5b53c596736951dcfd606214356573d9252840f0ac13b",
-  "androidSha256": "f94d9df5393d21ef0c4d5d47937f6c15666b52122c4d4651be82fdcfc74b2bd2",
-  "publishedAt": 1797691127
+  "notes": "v2.3.8 在线更新功能测试版（双端）：电脑端与安卓版启动时检查更新并弹出动画提示，支持下载进度、SHA256 校验与自动安装；安卓版通过系统安装器覆盖升级（数据保留）。",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_Setup_2.3.8.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_2.3.8.apk",
+  "windowsSha256": "bda410650292390672e41f0ae6b16f6566fc2b4abdd657a9ce22b8413f61a7ba",
+  "androidSha256": "4278a2175ee2b8962e27978950b653781af1c5c4965969c7b7986b03627df7b9",
+  "publishedAt": 1797694170
 }

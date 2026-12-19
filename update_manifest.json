@@ -2,10 +2,10 @@
   "versionCode": 20308,
   "versionName": "2.3.8",
   "force": false,
-  "notes": "在线更新功能测试版：电脑端新增校园图 1:1 比例与 53 栋可进入楼宇；双端验证检查更新、更新动画、下载、SHA256 校验与安装流程。",
-  "windowsUrl": "https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_Setup_2.3.8.exe",
-  "androidUrl": "https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_2.3.8.apk",
-  "windowsSha256": "2d5c6f32b6f9d0c764816543b0b2366f49127a491df311c2e6d00370bce2629b",
-  "androidSha256": "f6dc0efbfc6e04e52dbd13233a163c9f0b30208eee6a7aab5a226536078112ee",
-  "publishedAt": 1797689258
+  "notes": "在线更新功能测试版（第二轮构建）：清单走 jsDelivr，下载走 GitHub 加速镜像（ghfast.top）；双端验证检查更新、更新动画、下载进度、SHA256 校验与安装。",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_Setup_2.3.8.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_2.3.8.apk",
+  "windowsSha256": "b0fa6b99125520f3d2e5b53c596736951dcfd606214356573d9252840f0ac13b",
+  "androidSha256": "f94d9df5393d21ef0c4d5d47937f6c15666b52122c4d4651be82fdcfc74b2bd2",
+  "publishedAt": 1797690547
 }

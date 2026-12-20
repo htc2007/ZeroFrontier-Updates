@@ -1,11 +1,11 @@
 {
-  "versionCode": 20503,
-  "versionName": "2.5.3",
+  "versionCode": 20504,
+  "versionName": "2.5.4",
   "force": false,
-  "notes": "【本次更新 · v2.5.3】\n· 修复电脑端猎豹反作弊实时检测在 Cheat Engine 等管理员权限作弊进程下漏检的问题：改用系统内核进程快照读取进程名，不再依赖目标进程权限；检测到第三方作弊软件运行后立即弹出账号异常通知，关闭后自动退出到登录界面",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.3/ZeroFrontier_Setup_2.5.3.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.3/ZeroFrontier_2.5.3.apk",
-  "windowsSha256": "dcf78a9e2ed6572512e49d76d7311315fbb149926954cb12abfd5be5bf0427d8",
-  "androidSha256": "4d4ec8b6ac67761b18b9346e98e1e7978448804aa92f056f8a347f8c53ce1c88",
-  "publishedAt": 1797769191
+  "notes": "【本次更新 · v2.5.4】\n· 修复账号异常 / 环境异常通知页与登录页、大厅重叠显示的问题：异常通知固定置顶并隐藏下层页面，关闭后正常回到登录界面",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.4/ZeroFrontier_Setup_2.5.4.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.4/ZeroFrontier_2.5.4.apk",
+  "windowsSha256": "cf64e9cd07b9d9650d248018e6d57df1eb0ec5d78f0177b617debd8651fd09ac",
+  "androidSha256": "24b3bb3f9dd451eeff906425823e6f230a95b762d61b5b16f4d5660024fba2b5",
+  "publishedAt": 1797771045
 }

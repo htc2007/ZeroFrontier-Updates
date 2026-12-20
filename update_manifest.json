@@ -1,11 +1,11 @@
 {
-  "versionCode": 20308,
-  "versionName": "2.3.8",
+  "versionCode": 20309,
+  "versionName": "2.3.9",
   "force": false,
-  "notes": "v2.3.8 在线更新功能测试版（双端）：电脑端与安卓版启动时检查更新并弹出动画提示，支持下载进度、SHA256 校验与自动安装；安卓版通过系统安装器覆盖升级（数据保留）。",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_Setup_2.3.8.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.8/ZeroFrontier_2.3.8.apk",
-  "windowsSha256": "bda410650292390672e41f0ae6b16f6566fc2b4abdd657a9ce22b8413f61a7ba",
-  "androidSha256": "4278a2175ee2b8962e27978950b653781af1c5c4965969c7b7986b03627df7b9",
-  "publishedAt": 1797694170
+  "notes": "v2.3.9 更新：\n1. 电脑端与安卓版设置页重做：画面 / 操作 / 音频 / 界面 / 其他 五个分类，新增 FOV、画面亮度、镜头灵敏度、垂直视角反转、主音量、准星大小与颜色、命中反馈、显示帧率、显示联机状态、恢复默认设置等，移动端列表支持上下滑动。\n2. 移动端字体整体放大（小字约 1.4 倍），按钮与正文更易读。\n3. 修复移动端测试调试透视骨骼 / 红框位置偏移（按真实画布尺寸居中）。",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.9/ZeroFrontier_Setup_2.3.9.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.9/ZeroFrontier_2.3.9.apk",
+  "windowsSha256": "1d32c78ade31cdb8406f3d403690c43585d745e8175c854cd8998e551acfcc1c",
+  "androidSha256": "b1b2d30bb00c6897376f562219cf4dd48b1b440483eb5cd021e16a31a19c9c36",
+  "publishedAt": 1797729791
 }

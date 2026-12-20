@@ -1,11 +1,11 @@
 {
-  "versionCode": 20409,
-  "versionName": "2.4.9",
+  "versionCode": 20500,
+  "versionName": "2.5.0",
   "force": false,
-  "notes": "【本次更新 · v2.4.9】\n· 修复 Unity 仪表盘玩家管理中删除的账号未自动同步到电脑端与安卓端管理员后台的问题\n· 新增 Unity 官方活跃玩家名单自动同步：管理员后台刷新时按官方名单校验本机账号，已删除账号自动清理并写入删除墓碑\n· 公开玩家目录中残留的已删除账号旧记录不再显示，移除固定种子账号的重复合并\n· 本机自建且未绑定 Unity Cloud 的账号、当前登录账号与新注册账号不受影响，已删除账号的本机角色存档一并清理",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.9/ZeroFrontier_Setup_2.4.9.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.9/ZeroFrontier_2.4.9.apk",
-  "windowsSha256": "724197b074baaa829fa324cfdd0345032521cbae290d80e3f909cb0a11db5289",
-  "androidSha256": "15dd0ebb0404360d9b342c1aced45a05c7eba21f4d102913da9678b97eee4a7c",
-  "publishedAt": 1797760782
+  "notes": "【本次更新 · v2.5.0】\n· 安卓端启用 ZeroFrontier 官方发布数字签名证书，安装与更新时由系统校验签名一致性\n· 启动时校验 APK 官方签名证书，非官方签名 / 重打包安装包按作弊处理并阻断进入游戏\n· 安卓端开镜时可直接按住瞄准按钮滑动转动视角，不再只能滑动空白区域\n· 注意：安卓旧版（Debug 签名）无法直接覆盖更新到 v2.5.0，请先卸载旧版再安装；之后版本可正常自动更新",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.0/ZeroFrontier_Setup_2.5.0.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.0/ZeroFrontier_2.5.0.apk",
+  "windowsSha256": "6e168fbee137f76d764e4fa174ed08c80bcc6246f22e080d36d8bf885cac3d63",
+  "androidSha256": "4d3a485d314d8ab7b48a3b44043a6fc23ecec1d141cc05be28c8007c6bf5c266",
+  "publishedAt": 1797763371
 }

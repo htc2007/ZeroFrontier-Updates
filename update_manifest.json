@@ -1,11 +1,11 @@
 {
-  "versionCode": 20404,
-  "versionName": "2.4.4",
+  "versionCode": 20405,
+  "versionName": "2.4.5",
   "force": false,
-  "notes": "【本次更新 · v2.4.4】\n· 移动端卡顿专项优化：本地存档加密改为改动后延迟合并写入，移除每 2 秒全量枚举存档与每帧触屏数组分配；辅助瞄准仅在瞄准 / 开火时扫描\n· 管理员后台删除账号同步：删除后写入云端删除记录，本机与其他设备不再恢复该账号；目标账号下次登录时自动注销 Unity Cloud 账号并清除云存档，仪表盘同步移除\n· 移动端取消独立冲刺按钮：摇杆向前推满自动奔跑，推不满不触发，原冲刺键位自动移除",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.4/ZeroFrontier_Setup_2.4.4.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.4/ZeroFrontier_2.4.4.apk",
-  "windowsSha256": "f69fc1b3b54a3a2ae7cbe63e29199a3e0bc6a8be05c1e7e27ac038143f70882f",
-  "androidSha256": "e77be34461270e4c9b54c4ccc9d8f9706850ffec84dd9d272c588d9c4d65485f",
-  "publishedAt": 1797745158
+  "notes": "【本次更新 · v2.4.5】\n· 设置新增「账号注销申请」：提交后进入 5 天冷静期，冷静期内登录该账号会自动取消注销申请并恢复登录\n· 5 天冷静期届满后，下次登录将自动执行删除账号流程：清除 Unity Cloud 账号、本机账号档案与全部游戏存档，且不可恢复\n· 提交注销申请后弹出确认提示，关闭提示窗将自动退出登录；管理员后台账号状态同步显示「注销中 · 剩余 X 天」与到期时间\n· 注销中状态随云端玩家目录同步，电脑端与移动端管理员后台均可查看剩余冷静期天数",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.5/ZeroFrontier_Setup_2.4.5.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.5/ZeroFrontier_2.4.5.apk",
+  "windowsSha256": "ae9f88a94720459d8bc1718fbbfb6e47e3e50641366779b419797e8abf5f3f9e",
+  "androidSha256": "bb91feeeddb1fac2e666ef38a4f7ce6ac8f8c8ccde0db5db6a877bae26f2e65",
+  "publishedAt": 1797747639
 }

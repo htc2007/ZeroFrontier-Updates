@@ -1,11 +1,11 @@
 {
-  "versionCode": 20403,
-  "versionName": "2.4.3",
+  "versionCode": 20404,
+  "versionName": "2.4.4",
   "force": false,
-  "notes": "【本次更新 · v2.4.3】\n· 本地存档加密：账号簿与本地存档快照全部按设备密钥加密校验，直接读取存档只能得到乱码；检测到存档被篡改会自动生成乱码文件并回滚到完好快照\n· 修复管理员修改封禁 / 禁言 / 追缴 / 核验 / 权限后，玩家重新登录状态未同步的问题（新增处置时间戳与云端目录下发，旧云快照不再覆盖较新的管理状态）\n· 设置新增：开镜模式（单点 / 长按 / 混合）、开火打断换弹（关 / 换弹打断 / 开火打断 / 混合打断）、辅助瞄准与辅助瞄准强度（电脑端与移动端同步生效）\n· 移动端设置新增「开镜可转动视角」：可选择开镜期间允许或锁定转向\n· 修复移动端自定义按键布局拖动坐标偏移，虚拟按键现在可以自由拖动到屏幕任意位置并保存\n· 新增辅助瞄准系统：准星靠近敌人时缓慢吸附帮助跟枪，可在设置中开关与调整强度",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.3/ZeroFrontier_Setup_2.4.3.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.3/ZeroFrontier_2.4.3.apk",
-  "windowsSha256": "0eeab340a781b363f07efbf0638154aef3e550386bedb4d0b57ecc148f29bcbb",
-  "androidSha256": "c3830d2fcf24c352e77baa04c3d52959b013049bb4fde0cfcbbe4c5aef2d1342",
-  "publishedAt": 1797742646
+  "notes": "【本次更新 · v2.4.4】\n· 移动端卡顿专项优化：本地存档加密改为改动后延迟合并写入，移除每 2 秒全量枚举存档与每帧触屏数组分配；辅助瞄准仅在瞄准 / 开火时扫描\n· 管理员后台删除账号同步：删除后写入云端删除记录，本机与其他设备不再恢复该账号；目标账号下次登录时自动注销 Unity Cloud 账号并清除云存档，仪表盘同步移除\n· 移动端取消独立冲刺按钮：摇杆向前推满自动奔跑，推不满不触发，原冲刺键位自动移除",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.4/ZeroFrontier_Setup_2.4.4.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.4/ZeroFrontier_2.4.4.apk",
+  "windowsSha256": "f69fc1b3b54a3a2ae7cbe63e29199a3e0bc6a8be05c1e7e27ac038143f70882f",
+  "androidSha256": "e77be34461270e4c9b54c4ccc9d8f9706850ffec84dd9d272c588d9c4d65485f",
+  "publishedAt": 1797745158
 }

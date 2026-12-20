@@ -1,11 +1,11 @@
 {
-  "versionCode": 20408,
-  "versionName": "2.4.8",
+  "versionCode": 20409,
+  "versionName": "2.4.9",
   "force": false,
-  "notes": "【本次更新 · v2.4.8】\n· 电脑端修复自动更新安装时旧进程仍占用文件导致解压覆盖失败的问题\n· 电脑端安装程序会先把更新内容解压到临时目录，等待旧游戏退出后再替换文件并启动新版本\n· 电脑端修复更新后无法自动拉起新版本的问题\n· 安卓端优化更新后系统安装器的连续更新流程",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.8/ZeroFrontier_Setup_2.4.8.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.8/ZeroFrontier_2.4.8.apk",
-  "windowsSha256": "cbf444de657f853903ddc56cce9514e09f85a868a0bf7c236b3f7278207d1915",
-  "androidSha256": "59d1afbcdf54ec7727db879064afaed6f1804fe6e4fb5dcebdcababe0759fa77",
-  "publishedAt": 1797750454
+  "notes": "【本次更新 · v2.4.9】\n· 修复 Unity 仪表盘玩家管理中删除的账号未自动同步到电脑端与安卓端管理员后台的问题\n· 新增 Unity 官方活跃玩家名单自动同步：管理员后台刷新时按官方名单校验本机账号，已删除账号自动清理并写入删除墓碑\n· 公开玩家目录中残留的已删除账号旧记录不再显示，移除固定种子账号的重复合并\n· 本机自建且未绑定 Unity Cloud 的账号、当前登录账号与新注册账号不受影响，已删除账号的本机角色存档一并清理",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.9/ZeroFrontier_Setup_2.4.9.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.9/ZeroFrontier_2.4.9.apk",
+  "windowsSha256": "724197b074baaa829fa324cfdd0345032521cbae290d80e3f909cb0a11db5289",
+  "androidSha256": "15dd0ebb0404360d9b342c1aced45a05c7eba21f4d102913da9678b97eee4a7c",
+  "publishedAt": 1797760782
 }

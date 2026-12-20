@@ -1,11 +1,11 @@
 {
-  "versionCode": 20406,
-  "versionName": "2.4.6",
+  "versionCode": 20407,
+  "versionName": "2.4.6-test",
   "force": false,
-  "notes": "【本次更新 · v2.4.6】\n· 修复自动更新下载成功后反复下载、无法跳转安装的问题\n· 更新包下载并校验通过后缓存在本机；再次点击更新会直接继续安装，不再重新下载\n· 安卓端新增安装未知应用授权检测：未授权时自动跳转授权页，授权返回后点击「继续安装」即可直接调起系统安装器\n· 安卓端修复系统安装器调起失败的问题，安装完成后继续安装按钮保持可用\n· 电脑端优化安装程序启动流程：下载后直接拉起安装程序，启动失败可点击「重试更新」直接重试安装",
+  "notes": "自动更新回归测试",
   "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.6/ZeroFrontier_Setup_2.4.6.exe",
   "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.6/ZeroFrontier_2.4.6.apk",
   "windowsSha256": "961a3b54f3d336b55ada51aa53c7defffc789f3970a35e579708b22c23fcc0b3",
   "androidSha256": "00e2e28e5b5d25c564a062c98ab08c783e7304221636be00ae39169fc9aab0b8",
-  "publishedAt": 1797749034
+  "publishedAt": 1797749095
 }

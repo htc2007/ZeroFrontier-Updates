@@ -1,11 +1,11 @@
 {
-  "versionCode": 20500,
-  "versionName": "2.5.0",
+  "versionCode": 20501,
+  "versionName": "2.5.1",
   "force": false,
-  "notes": "【本次更新 · v2.5.0】\n· 安卓端启用 ZeroFrontier 官方发布数字签名证书，安装与更新时由系统校验签名一致性\n· 启动时校验 APK 官方签名证书，非官方签名 / 重打包安装包按作弊处理并阻断进入游戏\n· 安卓端开镜时可直接按住瞄准按钮滑动转动视角，不再只能滑动空白区域\n· 注意：安卓旧版（Debug 签名）无法直接覆盖更新到 v2.5.0，请先卸载旧版再安装；之后版本可正常自动更新",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.0/ZeroFrontier_Setup_2.5.0.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.0/ZeroFrontier_2.5.0.apk",
-  "windowsSha256": "6e168fbee137f76d764e4fa174ed08c80bcc6246f22e080d36d8bf885cac3d63",
-  "androidSha256": "4d3a485d314d8ab7b48a3b44043a6fc23ecec1d141cc05be28c8007c6bf5c266",
-  "publishedAt": 1797763371
+  "notes": "【本次更新 · v2.5.1】\n· 移动端启动动画支持点击空白处跳过，提示文案同步改为“点击空白处可跳过”\n· 非官方签名安装包改按“环境异常”处理并阻断运行，不再按作弊封号处理\n· 猎豹反作弊实时检测增强：电脑端扩充常见修改器/作弊进程识别，安卓端补充作弊工具包与名称识别\n· 电脑端产品名称与文件属性统一为 ZeroFrontier零界边境，语言设置为简体中文，以后打包自动保持\n· 安装包与程序文件归属灵动猎豹工作室，除当前用户外其他账户不可修改\n· 修复更新仓库自动同步工作流对发布标签误触发导致的失败\n· 电脑端首次启动自动迁移旧版账号、设置与本地存档到新产品名目录，无需重新登录",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.1/ZeroFrontier_Setup_2.5.1.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.1/ZeroFrontier_2.5.1.apk",
+  "windowsSha256": "f4c08c2ebc9706f2482377f9a26f0e18c2b003a6454b61483ece553966e5712c",
+  "androidSha256": "6d50d5954158fb3d2f47e0ef458e007f2b8e312ef9f2c95be59021a02f15aced",
+  "publishedAt": 1797765246
 }

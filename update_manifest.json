@@ -5,7 +5,7 @@
   "notes": "【本次更新 · v2.4.2】\n· 在线更新修复：双端启动时并发探测多个更新源（GitHub Pages / jsDelivr / Raw / 代理镜像），自动取版本号最高的有效清单；自动忽略历史遗留的失效测试更新源；检查失败自动重试，成功后在主界面定时复查，切回游戏也会补查\n· 更新包下载支持主备线路切换：某条线路下载失败或校验不一致时自动换下一条镜像重试\n· 移动端管理员后台完整显示：账号列表放宽列宽、备注自动换行、注册/最近登录显示完整日期并增加「上下滑动查看全部」提示；测试调试授权改为双列可滑动、显示全部账号；邮件记录正文按内容自动撑高卡片、完整换行显示；数据与追缴页说明文字不再截断\n· 电脑端同步上述后台显示优化",
   "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.2/ZeroFrontier_Setup_2.4.2.exe",
   "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.2/ZeroFrontier_2.4.2.apk",
-  "windowsSha256": "2512289370e4eb9c3a1f627cb58bdc1e29f7834ce2c4bfbef2756e57938e8f1f",
-  "androidSha256": "6668ce7c85edc5cc2afb657e4a09d34e4440bdfc0a01e0c6e27eb4c466cc8ab3",
+  "windowsSha256": "4ce7d7fb0350e2eef941574266390be1245d71101a0ca600cd062672d514861a",
+  "androidSha256": "8de9ed5855c044019fd6679f4a8f5136ab91af07e436dc0b329c2813556196d3",
   "publishedAt": 1797739708
 }

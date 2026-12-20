@@ -1,11 +1,11 @@
 {
-  "versionCode": 20505,
-  "versionName": "2.5.5",
+  "versionCode": 20506,
+  "versionName": "2.5.6",
   "force": false,
-  "notes": "【本次更新 · v2.5.5】\n· 行动暂停菜单新增「设置」入口：暂停时可直接修改画面 / 操作 / 音频 / 界面 / 按键等全部设置并立即生效，关闭设置后仍保持在暂停状态",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.5/ZeroFrontier_Setup_2.5.5.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.5/ZeroFrontier_2.5.5.apk",
-  "windowsSha256": "ec4d737d2a5fb31201cb831d8de2572459a3fe367caba1e842d3f86fdc868708",
-  "androidSha256": "f9c7e7bfe94776a091c26c6f17908a9c9d3302461b36949a31539737f0aaf69f",
-  "publishedAt": 1797775777
+  "notes": "【本次更新 · v2.5.6】\n· 苏州幼专校园行动：全部楼房大门改到临校园道路一侧，删除原先入口；新增可交互双扇大门，靠近按交互键可开门 / 关门\n· 更新发布保留策略调整：GitHub 保留全部历史版本与更新内容，仅本地安装包保留最新 5 个版本",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.6/ZeroFrontier_Setup_2.5.6.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.6/ZeroFrontier_2.5.6.apk",
+  "windowsSha256": "1ef283b9f60fca44de70d355860ae00602d82e84dcb53b1c883cc30081dd7ac0",
+  "androidSha256": "e5cf784bcf303e697442bacfc3496c65a9120772c1c39d34167f2ad4341e11fe",
+  "publishedAt": 1797778150
 }

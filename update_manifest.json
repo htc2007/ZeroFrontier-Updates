@@ -1,11 +1,11 @@
 {
-  "versionCode": 20400,
-  "versionName": "2.4.0",
+  "versionCode": 20401,
+  "versionName": "2.4.1",
   "force": false,
-  "notes": "v2.4.0 更新：\n1. 账号同步：管理后台玩家列表接入 Unity Cloud 全服玩家目录，并与电脑端 / 安卓版账号数据对齐。\n2. 更新邮件：每封版本更新邮件正文改为对应版本的更新内容。\n3. 安卓版自定义按键：设置 → 操作 → 虚拟按键布局，可拖动全部触屏按键并保存 / 恢复默认。\n4. 安卓版界面整体放大：按钮、面板与文字统一放大，长文本自动换行，超出可滑动。\n5. 界面文案清理：移除游戏内与设置页外部参考字样。",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.0/ZeroFrontier_Setup_2.4.0.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.0/ZeroFrontier_2.4.0.apk",
-  "windowsSha256": "15cceb867c7c3b51c7bcfff2147d3765b93ac6ce86ea64ceb54058fc8db9c665",
-  "androidSha256": "d48cb923a2f9b6836de8dbd5cc8971d0474ff89f5c802b16159c265ea05d97f5",
-  "publishedAt": 1797734170
+  "notes": "【本次更新 · v2.4.1】\n· 安卓版局内流畅度优化：文本 HUD / 罗盘 / 撤离点改为降频刷新，透视与危险感知不再每帧全场扫描，敌人视线检测错峰，局内云同步降频\n· 操作设置双端同步：同一账号在电脑端与安卓版共用镜头灵敏度、开镜灵敏度、垂直反转、陀螺仪开关与灵敏度\n· 苏幼行动：付费撤离点 B 关闭时间延长至 4 分钟；限时撤离点 C 每次开放 90 秒；出生点固定为南门外或东门外；小地图按校园全图范围完整显示\n· 安卓版界面：文字与底板改为统一倍率整体放大，修复装备配置 / 改枪台 / 商城 / 仓库 / 邮件等页面互相遮挡，邮件正文按内容自动撑高底板",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.1/ZeroFrontier_Setup_2.4.1.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.1/ZeroFrontier_2.4.1.apk",
+  "windowsSha256": "de0b9e25b8fa540b0c3e0a9b953e361257bb7ffe60e779c1889396e662a6714d",
+  "androidSha256": "e8d8d9ea3a6994289270d6397384d74fa9e83dd61bd92f80a34a571bcd993980",
+  "publishedAt": 1797736899
 }

@@ -7,16 +7,17 @@
 游戏内 `Assets/StreamingAssets/update_url.txt` 第一行填写：
 
 ```text
-https://raw.githubusercontent.com/htc2007/ZeroFrontier-Updates/main/update_manifest.json
+https://htc2007.github.io/ZeroFrontier-Updates/update_manifest.json
 ```
 
-备用 CDN（jsDelivr，如 GitHub Raw 访问不稳定可换用）：
+备用 CDN（jsDelivr，缓存可能滞后，必要时访问 `https://purge.jsdelivr.net/gh/htc2007/ZeroFrontier-Updates@main/update_manifest.json` 刷新）：
 
 ```text
 https://cdn.jsdelivr.net/gh/htc2007/ZeroFrontier-Updates@main/update_manifest.json
 ```
 
-> 注意：`raw.githubusercontent.com` 与 `cdn.jsdelivr.net` 在中国大陆部分网络下可能不稳定；正式面向玩家发布时建议绑定自有域名 / 对象存储，或至少实测电脑端与移动端网络。
+> 注意：`raw.githubusercontent.com`、`cdn.jsdelivr.net` 与 `github.io` 在中国大陆部分网络下可能不稳定；正式面向玩家发布时建议绑定自有域名 / 对象存储，或至少实测电脑端与移动端网络。
+> 下载地址建议套一层国内可访问的 GitHub 加速前缀（当前清单使用 `https://ghfast.top/` + GitHub Release 原始链接），并在发版后实测两个安装包可下载。
 
 ## 清单字段说明
 
@@ -57,10 +58,10 @@ https://cdn.jsdelivr.net/gh/htc2007/ZeroFrontier-Updates@main/update_manifest.js
      "publishedAt": 1797688183
    }
    ```
-5. 提交并推送到 `main` 分支，GitHub Raw 生效后玩家启动游戏（或设置页点击「检查更新」）即可收到更新弹窗与更新动画。
+5. 提交并推送到 `main` 分支，GitHub Pages 生效后玩家启动游戏（或设置页点击「检查更新」）即可收到更新弹窗与更新动画。
 
 ## 注意事项
 
 - `versionCode` 只能递增，不要回退。
-- 修改清单后 GitHub Raw 可能有几分钟缓存；紧急发版可换用 jsDelivr 或带 `?v=时间戳` 的地址，但游戏内固定 URL 推荐保持不带参数的静态地址。
-- 当前仓库为初始清单（v2.3.7，`windowsUrl` / `androidUrl` 为空）：与电脑端/安卓版 v2.3.7 的 `BuildCode=20307` 相等，不会触发更新；发布下一版前请按上面步骤上传安装包并填写下载地址。
+- 修改清单后 GitHub Pages 通常 1 分钟内生效；jsDelivr / Raw 可能缓存旧清单，必要时使用带提交哈希的 jsDelivr 地址（如 `@6c0c93c`）或等待缓存刷新。
+- 当前仓库清单为 v2.3.9（`versionCode=20309`），发布下一版前请按上面步骤替换安装包、更新下载地址与 SHA256。

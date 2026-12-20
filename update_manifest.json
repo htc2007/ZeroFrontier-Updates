@@ -5,7 +5,7 @@
   "notes": "v2.3.9 更新：\n1. 电脑端与安卓版设置页重做：画面 / 操作 / 音频 / 界面 / 其他 五个分类，新增 FOV、画面亮度、镜头灵敏度、垂直视角反转、主音量、准星大小与颜色、命中反馈、显示帧率、显示联机状态、恢复默认设置等，移动端列表支持上下滑动。\n2. 移动端字体整体放大（小字约 1.4 倍），按钮与正文更易读。\n3. 修复移动端测试调试透视骨骼 / 红框位置偏移（按真实画布尺寸居中）。",
   "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.9/ZeroFrontier_Setup_2.3.9.exe",
   "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.9/ZeroFrontier_2.3.9.apk",
-  "windowsSha256": "1d32c78ade31cdb8406f3d403690c43585d745e8175c854cd8998e551acfcc1c",
-  "androidSha256": "b1b2d30bb00c6897376f562219cf4dd48b1b440483eb5cd021e16a31a19c9c36",
-  "publishedAt": 1797729791
+  "windowsSha256": "4ff499755b261e1429993323b54898be94414735eeda888630219b03b50650a0",
+  "androidSha256": "e314fcc4a3a61373089dfd5aae7d89528ae0d2047278b7c9850472737c18eff5",
+  "publishedAt": 1797751200
 }

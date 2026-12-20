@@ -1,11 +1,11 @@
 {
-  "versionCode": 20504,
-  "versionName": "2.5.4",
+  "versionCode": 20505,
+  "versionName": "2.5.5",
   "force": false,
-  "notes": "【本次更新 · v2.5.4】\n· 修复账号异常 / 环境异常通知页与登录页、大厅重叠显示的问题：异常通知固定置顶并隐藏下层页面，关闭后正常回到登录界面",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.4/ZeroFrontier_Setup_2.5.4.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.4/ZeroFrontier_2.5.4.apk",
-  "windowsSha256": "cf64e9cd07b9d9650d248018e6d57df1eb0ec5d78f0177b617debd8651fd09ac",
-  "androidSha256": "24b3bb3f9dd451eeff906425823e6f230a95b762d61b5b16f4d5660024fba2b5",
-  "publishedAt": 1797771045
+  "notes": "【本次更新 · v2.5.5】\n· 行动暂停菜单新增「设置」入口：暂停时可直接修改画面 / 操作 / 音频 / 界面 / 按键等全部设置并立即生效，关闭设置后仍保持在暂停状态",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.5/ZeroFrontier_Setup_2.5.5.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.5/ZeroFrontier_2.5.5.apk",
+  "windowsSha256": "ec4d737d2a5fb31201cb831d8de2572459a3fe367caba1e842d3f86fdc868708",
+  "androidSha256": "f9c7e7bfe94776a091c26c6f17908a9c9d3302461b36949a31539737f0aaf69f",
+  "publishedAt": 1797775777
 }

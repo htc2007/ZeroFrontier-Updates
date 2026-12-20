@@ -1,11 +1,11 @@
 {
-  "versionCode": 20502,
-  "versionName": "2.5.2",
+  "versionCode": 20503,
+  "versionName": "2.5.3",
   "force": false,
-  "notes": "【本次更新 · v2.5.2】\n· 移动端虚拟按键布局支持自定义按键大小：点选按键后可用 －/＋ 在 60%~150% 调节并保存\n· 移动端付费快撤改为点击「交互」键确认撤离，不再需要按 N（电脑端仍按 N）\n· 双端付费快撤涨到 50 万封顶后继续开放 1 分钟再关闭（普通地图共约 3 分钟，苏幼行动共约 5 分钟）\n· 移动端卡顿专项优化：反作弊安卓扫描改为降频与分帧执行，局内暂停云存档同步，HUD 小地图 / 罗盘 / 准星拆分为独立 Canvas 并减少无效刷新",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.2/ZeroFrontier_Setup_2.5.2.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.2/ZeroFrontier_2.5.2.apk",
-  "windowsSha256": "c34d825fc884ec1608c579628f20eacb50b2105e655757943d288c3e5bc73437",
-  "androidSha256": "b660f6948c75f44ef1064e537b96f4623ad7557508023e78547f79db5082f62d",
-  "publishedAt": 1797768006
+  "notes": "【本次更新 · v2.5.3】\n· 修复电脑端猎豹反作弊实时检测在 Cheat Engine 等管理员权限作弊进程下漏检的问题：改用系统内核进程快照读取进程名，不再依赖目标进程权限；检测到第三方作弊软件运行后立即弹出账号异常通知，关闭后自动退出到登录界面",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.3/ZeroFrontier_Setup_2.5.3.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.3/ZeroFrontier_2.5.3.apk",
+  "windowsSha256": "dcf78a9e2ed6572512e49d76d7311315fbb149926954cb12abfd5be5bf0427d8",
+  "androidSha256": "4d4ec8b6ac67761b18b9346e98e1e7978448804aa92f056f8a347f8c53ce1c88",
+  "publishedAt": 1797769191
 }

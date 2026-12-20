@@ -1,11 +1,11 @@
 {
-  "versionCode": 20401,
-  "versionName": "2.4.1",
+  "versionCode": 20402,
+  "versionName": "2.4.2",
   "force": false,
-  "notes": "【本次更新 · v2.4.1】\n· 安卓版局内流畅度优化：文本 HUD / 罗盘 / 撤离点改为降频刷新，透视与危险感知不再每帧全场扫描，敌人视线检测错峰，局内云同步降频\n· 操作设置双端同步：同一账号在电脑端与安卓版共用镜头灵敏度、开镜灵敏度、垂直反转、陀螺仪开关与灵敏度\n· 苏幼行动：付费撤离点 B 关闭时间延长至 4 分钟；限时撤离点 C 每次开放 90 秒；出生点固定为南门外或东门外；小地图按校园全图范围完整显示\n· 安卓版界面：文字与底板改为统一倍率整体放大，修复装备配置 / 改枪台 / 商城 / 仓库 / 邮件等页面互相遮挡，邮件正文按内容自动撑高底板",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.1/ZeroFrontier_Setup_2.4.1.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.1/ZeroFrontier_2.4.1.apk",
-  "windowsSha256": "de0b9e25b8fa540b0c3e0a9b953e361257bb7ffe60e779c1889396e662a6714d",
-  "androidSha256": "e8d8d9ea3a6994289270d6397384d74fa9e83dd61bd92f80a34a571bcd993980",
-  "publishedAt": 1797736899
+  "notes": "【本次更新 · v2.4.2】\n· 在线更新修复：双端启动时并发探测多个更新源（GitHub Pages / jsDelivr / Raw / 代理镜像），自动取版本号最高的有效清单；自动忽略历史遗留的失效测试更新源；检查失败自动重试，成功后在主界面定时复查，切回游戏也会补查\n· 更新包下载支持主备线路切换：某条线路下载失败或校验不一致时自动换下一条镜像重试\n· 移动端管理员后台完整显示：账号列表放宽列宽、备注自动换行、注册/最近登录显示完整日期并增加「上下滑动查看全部」提示；测试调试授权改为双列可滑动、显示全部账号；邮件记录正文多行完整显示；数据与追缴页说明文字不再截断\n· 电脑端同步上述后台显示优化",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.2/ZeroFrontier_Setup_2.4.2.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.2/ZeroFrontier_2.4.2.apk",
+  "windowsSha256": "ab08c70a47eac4307368f4c483954bb04a79f7e25721f4017145254b93b3cf45",
+  "androidSha256": "1884e2bafec4d21ee6fb8bf6aa1638589f913e4a3da825ecd9b87cb59fe9f871",
+  "publishedAt": 1797739708
 }

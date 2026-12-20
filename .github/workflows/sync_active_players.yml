@@ -5,6 +5,7 @@ on:
     - cron: '*/5 * * * *'
   workflow_dispatch:
   push:
+    branches: [ main ]
     paths:
       - '.github/workflows/sync_active_players.yml'
 
@@ -21,6 +22,8 @@ jobs:
     steps:
       - name: Checkout update repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Fetch active players from Unity Player Identity Admin API
         env:
@@ -112,4 +115,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore: sync Unity active players $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          git push origin HEAD:main

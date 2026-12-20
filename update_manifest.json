@@ -1,11 +1,11 @@
 {
-  "versionCode": 20501,
-  "versionName": "2.5.1",
+  "versionCode": 20502,
+  "versionName": "2.5.2",
   "force": false,
-  "notes": "【本次更新 · v2.5.1】\n· 移动端启动动画支持点击空白处跳过，提示文案同步改为“点击空白处可跳过”\n· 非官方签名安装包改按“环境异常”处理并阻断运行，不再按作弊封号处理\n· 猎豹反作弊实时检测增强：电脑端扩充常见修改器/作弊进程识别，安卓端补充作弊工具包与名称识别\n· 电脑端产品名称与文件属性统一为 ZeroFrontier零界边境，语言设置为简体中文，以后打包自动保持\n· 安装包与程序文件归属灵动猎豹工作室，除当前用户外其他账户不可修改\n· 修复更新仓库自动同步工作流对发布标签误触发导致的失败\n· 电脑端首次启动自动迁移旧版账号、设置与本地存档到新产品名目录，无需重新登录",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.1/ZeroFrontier_Setup_2.5.1.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.1/ZeroFrontier_2.5.1.apk",
-  "windowsSha256": "f4c08c2ebc9706f2482377f9a26f0e18c2b003a6454b61483ece553966e5712c",
-  "androidSha256": "6d50d5954158fb3d2f47e0ef458e007f2b8e312ef9f2c95be59021a02f15aced",
-  "publishedAt": 1797765246
+  "notes": "【本次更新 · v2.5.2】\n· 移动端虚拟按键布局支持自定义按键大小：点选按键后可用 －/＋ 在 60%~150% 调节并保存\n· 移动端付费快撤改为点击「交互」键确认撤离，不再需要按 N（电脑端仍按 N）\n· 双端付费快撤涨到 50 万封顶后继续开放 1 分钟再关闭（普通地图共约 3 分钟，苏幼行动共约 5 分钟）\n· 移动端卡顿专项优化：反作弊安卓扫描改为降频与分帧执行，局内暂停云存档同步，HUD 小地图 / 罗盘 / 准星拆分为独立 Canvas 并减少无效刷新",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.2/ZeroFrontier_Setup_2.5.2.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.2/ZeroFrontier_2.5.2.apk",
+  "windowsSha256": "c34d825fc884ec1608c579628f20eacb50b2105e655757943d288c3e5bc73437",
+  "androidSha256": "b660f6948c75f44ef1064e537b96f4623ad7557508023e78547f79db5082f62d",
+  "publishedAt": 1797768006
 }

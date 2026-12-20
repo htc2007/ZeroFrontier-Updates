@@ -102,10 +102,14 @@ jobs:
         run: |
           git config user.name "ZeroFrontier Player Sync"
           git config user.email "actions@users.noreply.github.com"
-          if git diff --quiet -- active_players.json; then
+          if [ -z "$(git status --porcelain -- active_players.json)" ]; then
             echo "no change"
             exit 0
           fi
           git add active_players.json
+          if git diff --cached --quiet; then
+            echo "no staged change"
+            exit 0
+          fi
           git commit -m "chore: sync Unity active players $(date -u +%Y-%m-%dT%H:%MZ)"
           git push

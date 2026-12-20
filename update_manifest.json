@@ -1,11 +1,11 @@
 {
-  "versionCode": 20309,
-  "versionName": "2.3.9",
+  "versionCode": 20400,
+  "versionName": "2.4.0",
   "force": false,
-  "notes": "v2.3.9 更新：\n1. 电脑端与安卓版设置页重做：画面 / 操作 / 音频 / 界面 / 其他 五个分类，新增 FOV、画面亮度、镜头灵敏度、垂直视角反转、主音量、准星大小与颜色、命中反馈、显示帧率、显示联机状态、恢复默认设置等，移动端列表支持上下滑动。\n2. 移动端字体整体放大（小字约 1.4 倍），按钮与正文更易读。\n3. 修复移动端测试调试透视骨骼 / 红框位置偏移（按真实画布尺寸居中）。",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.9/ZeroFrontier_Setup_2.3.9.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.3.9/ZeroFrontier_2.3.9.apk",
-  "windowsSha256": "4ff499755b261e1429993323b54898be94414735eeda888630219b03b50650a0",
-  "androidSha256": "e314fcc4a3a61373089dfd5aae7d89528ae0d2047278b7c9850472737c18eff5",
-  "publishedAt": 1797751200
+  "notes": "v2.4.0 更新：\n1. 账号同步：管理后台玩家列表接入 Unity Cloud 全服玩家目录，并与电脑端 / 安卓版账号数据对齐。\n2. 更新邮件：每封版本更新邮件正文改为对应版本的更新内容。\n3. 安卓版自定义按键：设置 → 操作 → 虚拟按键布局，可拖动全部触屏按键并保存 / 恢复默认。\n4. 安卓版界面整体放大：按钮、面板与文字统一放大，长文本自动换行，超出可滑动。\n5. 界面文案清理：移除游戏内与设置页外部参考字样。",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.0/ZeroFrontier_Setup_2.4.0.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.4.0/ZeroFrontier_2.4.0.apk",
+  "windowsSha256": "15cceb867c7c3b51c7bcfff2147d3765b93ac6ce86ea64ceb54058fc8db9c665",
+  "androidSha256": "d48cb923a2f9b6836de8dbd5cc8971d0474ff89f5c802b16159c265ea05d97f5",
+  "publishedAt": 1797734170
 }

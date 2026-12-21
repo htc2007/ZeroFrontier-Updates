@@ -1,11 +1,11 @@
 {
-  "versionCode": 20603,
-  "versionName": "2.6.3",
+  "versionCode": 20604,
+  "versionName": "2.6.4",
   "force": false,
-  "notes": "【本次更新 · v2.6.3】\n· 新增修改密码功能：大厅「设置 → 其他 → 账号」点击右侧「修改」即可修改登录密码，PC 端与移动端通用\n· 修改密码需验证原密码并输入两次新密码，成功后同步更新本机密码摘要、记住的密码与 Unity Cloud 登录凭据\n· 修改成功后自动请求云存档同步，其他设备使用新密码登录即可生效\n· 保留 v2.6.2 的账号异常提示与时间检测修复",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.3/ZeroFrontier_Setup_2.6.3.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.3/ZeroFrontier_2.6.3.apk",
-  "windowsSha256": "4b310fe2a30da284c3cfb8a0b65d80325f158f371eab42ec7309b61438e6df0d",
-  "androidSha256": "c97b7d27c15c5616fa786dbaa4247d0898799b5e7b5c128940b616e4b239f812",
-  "publishedAt": 1797856260
+  "notes": "【本次更新 · v2.6.4】\n· 新增邮箱绑定：大厅「设置 → 其他 → 邮箱绑定」可绑定/更换邮箱，验证码 5 分钟内有效\n· 新增登录邮箱验证码：账号绑定邮箱后，登录时需要输入绑定邮箱收到的 6 位验证码\n· 新增忘记密码：登录页点击「忘记密码」，通过绑定邮箱验证码重置登录密码\n· 邮箱验证码由 Unity Cloud Code（Unity 国际服）发送，密钥仅保存在服务端\n· 保留 v2.6.3 的修改密码功能",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.4/ZeroFrontier_Setup_2.6.4.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.4/ZeroFrontier_2.6.4.apk",
+  "windowsSha256": "87e70e7a6a1fadebc15d0496c7730fda483e97002d2595c8e3c2a17376f0252a",
+  "androidSha256": "9bcfa545336b714fc4bb3f67c6f30063c80236312986d3817b64499da41321a5",
+  "publishedAt": 1797863010
 }

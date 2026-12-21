@@ -1,11 +1,11 @@
 {
-  "versionCode": 20602,
-  "versionName": "2.6.2",
+  "versionCode": 20603,
+  "versionName": "2.6.3",
   "force": false,
-  "notes": "【本次更新 · v2.6.2】\n· 修复时间完整性检测在正常大厅高帧率运行时误报「SPEEDHACK」的问题，不再每次登录都被误判为违规并弹出账号异常\n· 修复账号异常提示在关闭后、重新登录时又被云端旧快照恢复并反复弹出的问题\n· 账号异常提示改为本机只提示一次，关闭即清零并立即同步云端\n· 管理员后台执行「验证通过 / 清除观察」或把核验状态转回正常时，同步清除该账号的异常提示\n· 保留账号「需核验」后台标记，管理员未核验的账号仍可在后台正常复核处置",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.2/ZeroFrontier_Setup_2.6.2.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.2/ZeroFrontier_2.6.2.apk",
-  "windowsSha256": "90e18f76380f4124f9890b1eed8d9413211f0a2de993eb1cfb16a66899aa70fe",
-  "androidSha256": "0fee771021676ec256cbc427f8b0f3fc190c8f42fc770eeaa8c5e52a8854534d",
-  "publishedAt": 1797852794
+  "notes": "【本次更新 · v2.6.3】\n· 新增修改密码功能：大厅「设置 → 其他 → 账号」点击右侧「修改」即可修改登录密码，PC 端与移动端通用\n· 修改密码需验证原密码并输入两次新密码，成功后同步更新本机密码摘要、记住的密码与 Unity Cloud 登录凭据\n· 修改成功后自动请求云存档同步，其他设备使用新密码登录即可生效\n· 保留 v2.6.2 的账号异常提示与时间检测修复",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.3/ZeroFrontier_Setup_2.6.3.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.3/ZeroFrontier_2.6.3.apk",
+  "windowsSha256": "4b310fe2a30da284c3cfb8a0b65d80325f158f371eab42ec7309b61438e6df0d",
+  "androidSha256": "c97b7d27c15c5616fa786dbaa4247d0898799b5e7b5c128940b616e4b239f812",
+  "publishedAt": 1797856260
 }

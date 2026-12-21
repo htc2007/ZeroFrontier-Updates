@@ -1,11 +1,11 @@
 {
-  "versionCode": 20601,
-  "versionName": "2.6.1",
+  "versionCode": 20602,
+  "versionName": "2.6.2",
   "force": false,
-  "notes": "【本次更新 · v2.6.1】\n· 修复管理员撤销追缴工单后，玩家设备仍显示「待追缴」入口 / 追缴通知弹窗、仍被判定为被追缴状态的问题\n· 追缴工单的撤销 / 归档 / 核验 / 已缴状态现随云端处置记录与公开档案同步，换设备或重新登录后状态一致\n· 玩家在大厅停留期间每 20 秒自动同步一次管理员最新处置，撤销追缴后无需重登即可自动撤掉入口并关闭已失效的追缴弹窗\n· 已撤销的追缴工单不再计入累计追缴金额与待还金额，缴纳明细中标注「已撤销」",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.1/ZeroFrontier_Setup_2.6.1.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.1/ZeroFrontier_2.6.1.apk",
-  "windowsSha256": "9a8d8ccc60cacbf2484538a07c2292b57eea4a10ad003c22a2156f02d4ee9af9",
-  "androidSha256": "3bf11ee5a1c5ae2531ed3cd96c84d1f6d6fa3a98c5c3e0401a074b8b5ab15239",
-  "publishedAt": 1797847702
+  "notes": "【本次更新 · v2.6.2】\n· 修复时间完整性检测在正常大厅高帧率运行时误报「SPEEDHACK」的问题，不再每次登录都被误判为违规并弹出账号异常\n· 修复账号异常提示在关闭后、重新登录时又被云端旧快照恢复并反复弹出的问题\n· 账号异常提示改为本机只提示一次，关闭即清零并立即同步云端\n· 管理员后台执行「验证通过 / 清除观察」或把核验状态转回正常时，同步清除该账号的异常提示\n· 保留账号「需核验」后台标记，管理员未核验的账号仍可在后台正常复核处置",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.2/ZeroFrontier_Setup_2.6.2.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.2/ZeroFrontier_2.6.2.apk",
+  "windowsSha256": "90e18f76380f4124f9890b1eed8d9413211f0a2de993eb1cfb16a66899aa70fe",
+  "androidSha256": "0fee771021676ec256cbc427f8b0f3fc190c8f42fc770eeaa8c5e52a8854534d",
+  "publishedAt": 1797852794
 }

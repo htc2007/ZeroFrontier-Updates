@@ -1,11 +1,11 @@
 {
-  "versionCode": 20506,
-  "versionName": "2.5.6",
+  "versionCode": 20507,
+  "versionName": "2.5.7",
   "force": false,
-  "notes": "【本次更新 · v2.5.6】\n· 苏州幼专校园行动：全部楼房大门改到临校园道路一侧，删除原先入口；新增可交互双扇大门，靠近按交互键可开门 / 关门\n· 更新发布保留策略调整：GitHub 保留全部历史版本与更新内容，仅本地安装包保留最新 5 个版本",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.6/ZeroFrontier_Setup_2.5.6.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.6/ZeroFrontier_2.5.6.apk",
-  "windowsSha256": "1ef283b9f60fca44de70d355860ae00602d82e84dcb53b1c883cc30081dd7ac0",
-  "androidSha256": "e5cf784bcf303e697442bacfc3496c65a9120772c1c39d34167f2ad4341e11fe",
-  "publishedAt": 1797778150
+  "notes": "【本次更新 · v2.5.7】\n· 邮件可见性修复：账号注册前发出的全区邮件，在账号注册并登录后不再收到\n· 移动端倍镜黑幕修复：开镜视野恢复正圆黑圈，适配超宽屏不再显示为椭圆\n· 新增兑换码系统：管理后台可自定义奖励物品并一键生成发布 XXXX-XXXX-XXXX-XXXX 卡密，玩家在顶栏「兑换码」页输入卡密领取奖励",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.7/ZeroFrontier_Setup_2.5.7.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.7/ZeroFrontier_2.5.7.apk",
+  "windowsSha256": "2b89c9ae37e20d6eea12e50ea165946d3a8bbe88b47ef5073e1d7ace5e868532",
+  "androidSha256": "2289547d3c849353048cd6d77d3c06efb801e85c989ea6a0548f7ffb9a3d6bc0",
+  "publishedAt": 1797829855
 }

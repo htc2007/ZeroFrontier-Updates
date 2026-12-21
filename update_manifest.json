@@ -1,11 +1,11 @@
 {
-  "versionCode": 20509,
-  "versionName": "2.5.9",
+  "versionCode": 20600,
+  "versionName": "2.6.0",
   "force": false,
-  "notes": "【本次更新 · v2.5.9】\n· 修复管理员发布兑换码后，玩家在其他设备 / 其他账号无法使用已发布兑换码的问题：兑换码与核销状态改为随云端公开目录全服同步\n· 兑换页打开与点击「立即兑换」时自动拉取全服最新卡密与最新使用状态；修复云存档冲突时本地空数据可能覆盖远端兑换码的问题，撤回卡密也会跨设备生效",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.9/ZeroFrontier_Setup_2.5.9.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.9/ZeroFrontier_2.5.9.apk",
-  "windowsSha256": "1f4c5b9fc5d16cfc4d932b724a5b1719a5314b2d1f863706128a4c65970f2ce9",
-  "androidSha256": "fa5a0c3bcceb55c3e9b74f7fa52058d58e166347394e408b255ad8e93a3b679c",
-  "publishedAt": 1797834694
+  "notes": "【本次更新 · v2.6.0】\n· 修复联机后两个账号不在同一对局的问题：同一匹配会话的主机与客户端共用统一世界种子，物资房 / 大保险 / 撤离点 / 任务终端 / 箱子编号完全一致\n· 联机客户端不再本地刷出自己的敌人和 BOSS，统一由主机生成并同步；新增战场就绪快照重发，修复客户端加载时漏掉首批敌人、BOSS 或加载早于 Relay 连上时收不到快照的问题\n· 联机 BOSS 位置 / 血量 / 阶段 / 死亡状态同步到全队，队友造成的 BOSS 伤害由主机统一结算\n· 修复切到后台或加载卡顿后，猎豹反作弊时间完整性可能误报 SPEEDHACK 的问题",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.0/ZeroFrontier_Setup_2.6.0.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.0/ZeroFrontier_2.6.0.apk",
+  "windowsSha256": "a773db08afb62072f940287a2f9d459352178c8bea8ca2139c13ccac85a522b6",
+  "androidSha256": "b870e2f75539d7d2b55f29f3937b833869a4f9cfe3d38007e53929cbd3924480",
+  "publishedAt": 1797841889
 }

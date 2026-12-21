@@ -1,11 +1,11 @@
 {
-  "versionCode": 20507,
-  "versionName": "2.5.7",
+  "versionCode": 20508,
+  "versionName": "2.5.8",
   "force": false,
-  "notes": "【本次更新 · v2.5.7】\n· 邮件可见性修复：账号注册前发出的全区邮件，在账号注册并登录后不再收到\n· 移动端倍镜黑幕修复：开镜视野恢复正圆黑圈，适配超宽屏不再显示为椭圆\n· 新增兑换码系统：管理后台可自定义奖励物品并一键生成发布 XXXX-XXXX-XXXX-XXXX 卡密，玩家在顶栏「兑换码」页输入卡密领取奖励",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.7/ZeroFrontier_Setup_2.5.7.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.7/ZeroFrontier_2.5.7.apk",
-  "windowsSha256": "2b89c9ae37e20d6eea12e50ea165946d3a8bbe88b47ef5073e1d7ace5e868532",
-  "androidSha256": "2289547d3c849353048cd6d77d3c06efb801e85c989ea6a0548f7ffb9a3d6bc0",
-  "publishedAt": 1797829855
+  "notes": "【本次更新 · v2.5.8】\n· 管理后台兑换码列表改为单张卡密独立「复制」按钮，不再批量复制全部未使用卡密\n· 玩家兑换码兑换成功后奖励通过定向邮件发放，需前往「邮件」点击「领取附件」领取（物品 / 零界币 / 点券均支持）",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.8/ZeroFrontier_Setup_2.5.8.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.5.8/ZeroFrontier_2.5.8.apk",
+  "windowsSha256": "535ce22edf37f7ed6a06aa5c3290c1cf479ebbb16bd01172a87786f516772dee",
+  "androidSha256": "14892d30a8dba81732119b8b862654158d143b72b2680ba45fa0c812b6d2e37c",
+  "publishedAt": 1797832062
 }

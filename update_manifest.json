@@ -1,11 +1,11 @@
 {
-  "versionCode": 20600,
-  "versionName": "2.6.0",
+  "versionCode": 20610,
+  "versionName": "2.6.1",
   "force": false,
-  "notes": "【本次更新 · v2.6.0】\n· 修复联机后两个账号不在同一对局的问题：同一匹配会话的主机与客户端共用统一世界种子，物资房 / 大保险 / 撤离点 / 任务终端 / 箱子编号完全一致\n· 联机客户端不再本地刷出自己的敌人和 BOSS，统一由主机生成并同步；新增战场就绪快照重发，修复客户端加载时漏掉首批敌人、BOSS 或加载早于 Relay 连上时收不到快照的问题\n· 联机 BOSS 位置 / 血量 / 阶段 / 死亡状态同步到全队，队友造成的 BOSS 伤害由主机统一结算\n· 修复切到后台或加载卡顿后，猎豹反作弊时间完整性可能误报 SPEEDHACK 的问题",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.0/ZeroFrontier_Setup_2.6.0.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.0/ZeroFrontier_2.6.0.apk",
-  "windowsSha256": "a773db08afb62072f940287a2f9d459352178c8bea8ca2139c13ccac85a522b6",
-  "androidSha256": "b870e2f75539d7d2b55f29f3937b833869a4f9cfe3d38007e53929cbd3924480",
-  "publishedAt": 1797841889
+  "notes": "【本次更新 · v2.6.1】\n· 修复管理员撤销追缴工单后，玩家设备仍显示「待追缴」入口 / 追缴通知弹窗、仍被判定为被追缴状态的问题\n· 追缴工单的撤销 / 归档 / 核验 / 已缴状态现随云端处置记录与公开档案同步，换设备或重新登录后状态一致\n· 玩家在大厅停留期间每 20 秒自动同步一次管理员最新处置，撤销追缴后无需重登即可自动撤掉入口并关闭已失效的追缴弹窗\n· 已撤销的追缴工单不再计入累计追缴金额与待还金额，缴纳明细中标注「已撤销」",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.1/ZeroFrontier_Setup_2.6.1.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.1/ZeroFrontier_2.6.1.apk",
+  "windowsSha256": "9a8d8ccc60cacbf2484538a07c2292b57eea4a10ad003c22a2156f02d4ee9af9",
+  "androidSha256": "3bf11ee5a1c5ae2531ed3cd96c84d1f6d6fa3a98c5c3e0401a074b8b5ab15239",
+  "publishedAt": 1797847702
 }

@@ -1,11 +1,11 @@
 {
-  "versionCode": 20604,
-  "versionName": "2.6.4",
+  "versionCode": 20605,
+  "versionName": "2.6.5",
   "force": false,
-  "notes": "【本次更新 · v2.6.4】\n· 新增邮箱绑定：大厅「设置 → 其他 → 邮箱绑定」可绑定/更换邮箱，验证码 5 分钟内有效\n· 新增登录邮箱验证码：账号绑定邮箱后，登录时需要输入绑定邮箱收到的 6 位验证码\n· 新增忘记密码：登录页点击「忘记密码」，通过绑定邮箱验证码重置登录密码\n· 邮箱验证码由 Unity Cloud Code（Unity 国际服）发送，密钥仅保存在服务端\n· 保留 v2.6.3 的修改密码功能",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.4/ZeroFrontier_Setup_2.6.4.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.4/ZeroFrontier_2.6.4.apk",
-  "windowsSha256": "87e70e7a6a1fadebc15d0496c7730fda483e97002d2595c8e3c2a17376f0252a",
-  "androidSha256": "9bcfa545336b714fc4bb3f67c6f30063c80236312986d3817b64499da41321a5",
-  "publishedAt": 1797863010
+  "notes": "【本次更新 · v2.6.5】\n· 邮箱验证范围调整：仅修改密码、忘记密码重置、新设备登录、新账号注册绑定、绑定邮箱后的首次登录需要邮箱验证码\n· 登录邮箱验证码弹窗新增「30 天内免邮箱验证」勾选，勾选并通过验证后本设备 30 天内登录无需验证码\n· 新账号注册成功后可选绑定邮箱，也可选择「暂不绑定」，之后在「设置 → 其他 → 邮箱绑定」中补绑\n· 修改密码弹窗新增邮箱验证码校验：发送验证码并验证通过后才能修改密码；未绑定邮箱需先绑定\n· 未绑定邮箱的账号可直接登录，不再强制在登录时绑定邮箱",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.5/ZeroFrontier_Setup_2.6.5.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.5/ZeroFrontier_2.6.5.apk",
+  "windowsSha256": "f97975aa5facbce3cd925e86e6856a4b2bbdc3835353b04bc5f32d536b738626",
+  "androidSha256": "1fb1eb9388707f3e406c0c3c551d610931d3b51a472b06dfe83ba77dfd0657bf",
+  "publishedAt": 1797929098
 }

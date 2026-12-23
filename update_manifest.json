@@ -1,11 +1,11 @@
 {
-  "versionCode": 20606,
-  "versionName": "2.6.6",
+  "versionCode": 20607,
+  "versionName": "2.6.7",
   "force": false,
-  "notes": "【本次更新 · v2.6.6】\n· 登录速度优化：活跃名单启动预取、公开目录与登录流程并行加载，减少大厅前的等待\n· 30 天免邮箱验证状态本机缓存：受信任设备再次登录无需等待服务端校验，直接进入游戏\n· 会话令牌改为后台认领写入，不再阻塞进入大厅\n· 邮箱验证码邮件正文新增账号 ID 行，方便核对当前账号",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.6/ZeroFrontier_Setup_2.6.6.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.6/ZeroFrontier_2.6.6.apk",
-  "windowsSha256": "30c79d8ab1fabe77af5381c9d94c979b5b2ddd76270abbffc3d413ddb8642856",
-  "androidSha256": "fe95252c10a3df70f5c7a335d10a13e625e99c58d6e3d72f67d40d462409e8aa",
-  "publishedAt": 1798033098
+  "notes": "【本次更新 · v2.6.7】\n· 新增成就系统：第一次进入行动、成功撤离、击杀、搜索容器、拾取物资时自动解锁并提示\n· 首次出售变卖物、购买物品、商城购物、更换装备、改枪组装、鉴定物资、投保、抽奖、扩容等操作也会解锁对应成就\n· 首次领取邮件、兑换兑换码、领取任务奖励、完成主线委托、提升势力声望、领取通行证奖励、添加好友、发送消息、编辑资料、绑定邮箱、修改密码均计入成就\n· 成就按账号保存，在个人信息 / 执行者档案中显示已解锁数量，并可打开成就墙查看全部成就",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.7/ZeroFrontier_Setup_2.6.7.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.7/ZeroFrontier_2.6.7.apk",
+  "windowsSha256": "973d9d8344982d038bacb7528fc375dd1d009eaaf0b94379e5311f7ba7d7b31c",
+  "androidSha256": "189727ce5675e6aabdf60c3dab5e69c70806370432271638cd666e3b3c2c12b4",
+  "publishedAt": 1798037009
 }

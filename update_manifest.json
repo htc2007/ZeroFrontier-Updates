@@ -1,11 +1,11 @@
 {
-    "versionCode":  20610,
-    "versionName":  "2.7.0",
-    "force":  false,
-    "notes":  "【本次更新 · v2.7.0】\n· 管理员后台账号列表改为以 Unity 仪表盘数据为准：完整显示全部 Unity 玩家（含匿名会话），名称显示 Unity 名称（如 admin#40033）、注册时间与最近登录时间同步 Unity 官方数据\n· 修复申请注销冷静期届满后未自动删除账号的问题：到期后由在线客户端自动执行注销、清理本机档案并写入删除记录，管理员后台显示自动注销到期账号",
-    "windowsUrl":  "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.0/ZeroFrontier_Setup_2.7.0.exe",
-    "androidUrl":  "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.0/ZeroFrontier_2.7.0.apk",
-    "windowsSha256":  "8a3b33eaccfcbfa609126f062a5c3579be0fd049275d49372ff321e6fef21cfe",
-    "androidSha256":  "e5e7c3cb34a1617ab14a3a1bd46fef678ca67e8cdf6df8df367c3b43cb00abf8",
-    "publishedAt":  1798290285
+  "versionCode": 20701,
+  "versionName": "2.7.1",
+  "force": false,
+  "notes": "【本次更新 · v2.7.1】\n· 管理员后台可直接删除未绑定游戏账号的 Unity 匿名会话：账号列表显示「Unity 匿名会话 · 可删除」，超级管理员点击「删除账号」并确认后立即从列表移除，同时写入最终删除记录，不再随 Unity 活跃名单重新出现（其他设备同步后也会隐藏）\n· 删除账号确认弹窗重新排版：匿名会话单独显示 Player ID 与影响说明，普通账号保留原有提示",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.1/ZeroFrontier_Setup_2.7.1.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.1/ZeroFrontier_2.7.1.apk",
+  "windowsSha256": "ebf8ead196683bfb1421b3820777ccc7dd651332c410ada8dcf224802f61cd4f",
+  "androidSha256": "d31c309fd8df17b80bf8b6ed6a9b8e676a6c38823abf689b694cce424a65d192",
+  "publishedAt": 1798294077
 }

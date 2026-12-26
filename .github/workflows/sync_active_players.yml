@@ -52,6 +52,10 @@ jobs:
               with urllib.request.urlopen(req, timeout=30) as resp:
                   data = json.load(resp)
               results = data.get("results") or []
+              if results and not players:
+                  print("USER_KEYS=" + ",".join(sorted(results[0].keys())))
+                  meta0 = results[0].get("usernamePasswordLoginMetadata") or {}
+                  print("META_KEYS=" + ",".join(sorted(meta0.keys())))
               for u in results:
                   pid = (u.get("id") or "").strip()
                   if not pid or pid in seen:

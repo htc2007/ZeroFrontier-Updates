@@ -1,11 +1,11 @@
 {
-  "versionCode": 20608,
-  "versionName": "2.6.8",
+  "versionCode": 20609,
+  "versionName": "2.6.9",
   "force": false,
-  "notes": "【本次更新 · v2.6.8】\n· 新增成就系统：第一次进入行动、成功撤离、击杀、搜索容器、拾取物资时自动解锁并提示\n· 首次出售变卖物、购买物品、商城购物、更换装备、改枪组装、鉴定物资、投保、抽奖、扩容等操作也会解锁对应成就\n· 首次领取邮件、兑换兑换码、领取任务奖励、完成主线委托、提升势力声望、领取通行证奖励、添加好友、发送消息、编辑资料、绑定邮箱、修改密码均计入成就\n· 成就按账号保存，在个人信息 / 执行者档案中显示已解锁数量，并可打开成就墙查看全部成就\n· 修复成就墙无法向下查看全部成就：支持按住拖动、鼠标滚轮以及右上角 ▲ ▼ 按钮滚动查看全部 30 项",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.8/ZeroFrontier_Setup_2.6.8.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.8/ZeroFrontier_2.6.8.apk",
-  "windowsSha256": "7111a25f7b924212a01aa0ffcd6dc8c7615f51e0371fde6234be4a5c88029b8e",
-  "androidSha256": "105215b0adb7fe10a26c5ef868c4a9f208f7d15db74d370efe5aaccff3ce7a87",
-  "publishedAt": 1798083863
+  "notes": "【本次更新 · v2.6.9】\n· 新增成就系统：第一次进入行动、成功撤离、击杀、搜索容器、拾取物资时自动解锁并提示\n· 首次出售变卖物、购买物品、商城购物、更换装备、改枪组装、鉴定物资、投保、抽奖、扩容等操作也会解锁对应成就\n· 首次领取邮件、兑换兑换码、领取任务奖励、完成主线委托、提升势力声望、领取通行证奖励、添加好友、发送消息、编辑资料、绑定邮箱、修改密码均计入成就\n· 成就按账号保存，在个人信息 / 执行者档案中显示已解锁数量，并可打开成就墙查看全部成就\n· 修复成就墙无法向下查看全部成就：支持按住拖动、鼠标滚轮以及右上角 ▲ ▼ 按钮滚动查看全部 30 项\n· 猎豹反作弊新增全量文件哈希校验：启动时逐个比对游戏文件 SHA-256，文件被修改、替换或缺失时弹出环境异常提示并阻断运行\n· 文件校验清单使用 RSA 数字签名保护，篡改游戏文件或校验清单均无法通过验证",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.9/ZeroFrontier_Setup_2.6.9.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.6.9/ZeroFrontier_2.6.9.apk",
+  "windowsSha256": "112935abbcdf1fb30793f657f24e0ffdcf56e316f58bd780eb2b2363e6578d34",
+  "androidSha256": "23cbbc8fc67dd47f1f6dbf1587460042f87fcdea72571589920afec80c51293a",
+  "publishedAt": 1798286185
 }

@@ -61,6 +61,7 @@ jobs:
                   players.append({
                       "id": pid,
                       "username": meta.get("username") or "",
+                      "displayName": (u.get("name") or "").strip(),
                       "disabled": bool(u.get("disabled", False)),
                       "createdAt": int(u.get("createdAt") or 0),
                       "lastLoginAt": int(u.get("lastLoginAt") or 0),

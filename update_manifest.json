@@ -1,11 +1,11 @@
 {
-  "versionCode": 20706,
-  "versionName": "2.7.6",
+  "versionCode": 20707,
+  "versionName": "2.7.7",
   "force": false,
-  "notes": "【本次更新 · v2.7.6】\n· 每次登录 admin 超级管理员账号后，自动同步 Unity 仪表盘玩家名单与 Cloud Save 云存档数据\n· 已在 Unity 仪表盘删除或已注销的账号，自动清理其 Cloud Save 键值（default/public/protected/private）与玩家文件\n· 管理员后台删除 / 注销到期的账号，登录后自动同步完成 Unity 账号、云存档与本机目录清理",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.6/ZeroFrontier_Setup_2.7.6.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.6/ZeroFrontier_2.7.6.apk",
-  "windowsSha256": "765d12ff62f4264ac8e29c00de35c7f1ebccf2f987bd27fef7a51f3b0a9a039c",
-  "androidSha256": "00a19237e31f6092ff879c3e8efdfe5e70e2d14d59ecbebab76c33e80cec8eef",
-  "publishedAt": 1798361976
+  "notes": "【本次更新 · v2.7.7】\n· 修复同名账号删除后重新注册，新账号邮件页仍显示旧账号开荒邮件、旧周报等记录的问题\n· 同名重新注册时自动清空旧账号残留在本机的仓库、配装、任务、成就、点券与邮件状态\n· 新账号只显示注册之后收到的系统邮件，旧账号的定向邮件不会再继承给新账号\n· 修复新账号仓库被误补旧初始物资（一级房卡、干电池组）的问题\n· 修复同名重新注册的新账号被旧账号删除墓碑误判拦截登录的问题",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.7/ZeroFrontier_Setup_2.7.7.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.7/ZeroFrontier_2.7.7.apk",
+  "windowsSha256": "ec45f9419272392aeedf4fd775019944b94d23946ec28dc0aa5f15f306bc5280",
+  "androidSha256": "f8195085f0fb91bdb0e88ac245b6af79e6aba0e4ded4b3e403442776f8a7c0b7",
+  "publishedAt": 1798366039
 }

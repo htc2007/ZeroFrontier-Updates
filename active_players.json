@@ -1,71 +1,23 @@
 {
   "projectId": "8ab00740-a4a1-4564-bd9d-7e9c4578641b",
-  "updatedAt": 1798309740,
-  "count": 12,
+  "updatedAt": 1798348102,
+  "count": 3,
   "players": [
-    {
-      "id": "019vsPqQEd4LagZRcV0OHSmDOal4",
-      "username": "123456",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797782295,
-      "lastLoginAt": 1797930669
-    },
     {
       "id": "5YYF0qZ6MM4PZrQPk9EnrACaLP3W",
       "username": "admin",
       "displayName": "",
       "disabled": false,
       "createdAt": 1797503072,
-      "lastLoginAt": 1798296332
+      "lastLoginAt": 1798347647
     },
     {
-      "id": "8ABHU1vcuJDCtZVVHKovV2lRkaFg",
-      "username": "",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797858791,
-      "lastLoginAt": 1797858791
-    },
-    {
-      "id": "8RYvrzv1yEWRY0JH32MB3Ivrhh4s",
+      "id": "MFkcWKHAaorXWJbPfdUlqjGC6b1a",
       "username": "test",
       "displayName": "",
       "disabled": false,
-      "createdAt": 1797753081,
-      "lastLoginAt": 1797753081
-    },
-    {
-      "id": "9B2p0cSGmsFuA4GcLGF5cGpyDIOH",
-      "username": "",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797859243,
-      "lastLoginAt": 1797859243
-    },
-    {
-      "id": "Dvjve3klZ4GoQWt3KY4xvITf3KNW",
-      "username": "",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797860400,
-      "lastLoginAt": 1797860400
-    },
-    {
-      "id": "RnPuzUHDaawkIvXlXX7WTgtud533",
-      "username": "",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797858743,
-      "lastLoginAt": 1797858743
-    },
-    {
-      "id": "f18WxQNFzWV326Jq5Nd8lOFPn9KF",
-      "username": "zf265reg",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797915693,
-      "lastLoginAt": 1797916016
+      "createdAt": 1798344632,
+      "lastLoginAt": 1798344632
     },
     {
       "id": "ol4xDBMlw6yJJC80WwN4naOAiGhN",
@@ -74,30 +26,6 @@
       "disabled": false,
       "createdAt": 1797503960,
       "lastLoginAt": 1798084586
-    },
-    {
-      "id": "vQkaDRQrT4qsYKMHqvbRpriphc99",
-      "username": "",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797860634,
-      "lastLoginAt": 1797860634
-    },
-    {
-      "id": "x79BUYhpV9NIUvIzHRVMf6Yk7okc",
-      "username": "",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797858753,
-      "lastLoginAt": 1797858753
-    },
-    {
-      "id": "yh8zQWP9hq7w8KYpzU0TPGCvCn1y",
-      "username": "",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1797861738,
-      "lastLoginAt": 1797861738
     }
   ]
 }

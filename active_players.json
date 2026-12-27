@@ -1,7 +1,7 @@
 {
   "projectId": "8ab00740-a4a1-4564-bd9d-7e9c4578641b",
-  "updatedAt": 1798348102,
-  "count": 3,
+  "updatedAt": 1798357715,
+  "count": 2,
   "players": [
     {
       "id": "5YYF0qZ6MM4PZrQPk9EnrACaLP3W",
@@ -9,15 +9,7 @@
       "displayName": "",
       "disabled": false,
       "createdAt": 1797503072,
-      "lastLoginAt": 1798347647
-    },
-    {
-      "id": "MFkcWKHAaorXWJbPfdUlqjGC6b1a",
-      "username": "test",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1798344632,
-      "lastLoginAt": 1798344632
+      "lastLoginAt": 1798355266
     },
     {
       "id": "ol4xDBMlw6yJJC80WwN4naOAiGhN",

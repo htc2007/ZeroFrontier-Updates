@@ -1,11 +1,11 @@
 {
-  "versionCode": 20703,
-  "versionName": "2.7.3",
+  "versionCode": 20704,
+  "versionName": "2.7.4",
   "force": false,
-  "notes": "【本次更新 · v2.7.3】\n· 移动端操控重做：虚拟按钮与摇杆改由原始触摸实时轮询驱动，修复按钮点击无反应 / 延迟反应，极快点按也不丢触发\n· 新增经验系统：每次登录 +1000 经验，完成一场正常对局 +5000 经验；执行者等级每 10000 经验 +1 级（不随赛季重置），赛季通行证每 10000 经验 +1 级（每 10 天换季重置）\n· 赛季通行证奖励改为每 20 级一档（Lv.20 / 40 / 60 / 80 / 100，100 级封顶）；新增执行者等级奖励每 10 级一档（Lv.10–100，大厅档案卡「等级奖励」领取）\n· Boss「信使」阵亡后掉落专属掉落箱（紫金色大箱，固定产出机密情报包 + 高稀有度物资），可搜索带出撤离\n· 测试调试支持 Boss：透视显示 Boss 方框与距离、自瞄 / 子弹追踪对 Boss 生效、Boss 命中正常计入反馈\n· 测试调试新增「加速」：开启后移动速度提升 100%\n· 移动端新增第二个开火按钮（开火 II），设置页可切换为不显示不启用\n· 管理员后台删除账号 / 注销到期时同步真正删除 Unity 仪表盘中的 Player Identity 玩家账号",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.3/ZeroFrontier_Setup_2.7.3.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.3/ZeroFrontier_2.7.3.apk",
-  "windowsSha256": "8c99764d823fc5bfc69dc09927bdce295fc408003fbb3ae60f7a4487fe3e8bf6",
-  "androidSha256": "5310cd2533df3ca622c7c249b48f648f32835eee2370542d7d77a7d08cdce06e",
-  "publishedAt": 1798343176
+  "notes": "【本次更新 · v2.7.4】\n· 修复管理员后台删除账号 / 注销冷静期到期后，Unity 仪表盘仍残留玩家的问题：管理员登录或打开后台时自动补删历史已注销账号，并实时刷新后台人数\n· 管理员删除账号 / 注销到期的同步删除队列支持追加任务，不再遗漏同时删除的账号",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.4/ZeroFrontier_Setup_2.7.4.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.4/ZeroFrontier_2.7.4.apk",
+  "windowsSha256": "7f02e771d4b3609e8a40996610311055d22f7301588311ac98c233b12af8924e",
+  "androidSha256": "145ed70f04df79196e872229bb3936a3119591e19adec6bb5c3e44989be2c53f",
+  "publishedAt": 1798348020
 }

@@ -1,11 +1,11 @@
 {
-  "versionCode": 20702,
-  "versionName": "2.7.2",
+  "versionCode": 20703,
+  "versionName": "2.7.3",
   "force": false,
-  "notes": "【本次更新 · v2.7.2】\n· 管理员后台对未绑定游戏账号的 Unity 匿名会话开放全部处置功能：封禁/解封、禁言/解禁、追缴、标记核验/验证通过、删除账号，匿名会话行不再只读\n· 匿名会话的处置结果（封禁中、禁言中、需核验/异常、追缴金额）直接显示在账号行，并写入审计日志与云端处置记录同步到其他设备；处置提示与弹窗使用「匿名会话 + Player ID 前 8 位」显示，不再暴露内部影子用户名",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.2/ZeroFrontier_Setup_2.7.2.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.2/ZeroFrontier_2.7.2.apk",
-  "windowsSha256": "a9d9e5438503fb93d55fea02e7e68cf3f69b9bcfdcc0292a3fc12fa3d5972b15",
-  "androidSha256": "c00f47a3365e476a1ca5f2258c3bad305862e19294feaade7c3e481f345f6785",
-  "publishedAt": 1798295608
+  "notes": "【本次更新 · v2.7.3】\n· 移动端操控重做：虚拟按钮与摇杆改由原始触摸实时轮询驱动，修复按钮点击无反应 / 延迟反应，极快点按也不丢触发\n· 新增经验系统：每次登录 +1000 经验，完成一场正常对局 +5000 经验；执行者等级每 10000 经验 +1 级（不随赛季重置），赛季通行证每 10000 经验 +1 级（每 10 天换季重置）\n· 赛季通行证奖励改为每 20 级一档（Lv.20 / 40 / 60 / 80 / 100，100 级封顶）；新增执行者等级奖励每 10 级一档（Lv.10–100，大厅档案卡「等级奖励」领取）\n· Boss「信使」阵亡后掉落专属掉落箱（紫金色大箱，固定产出机密情报包 + 高稀有度物资），可搜索带出撤离\n· 测试调试支持 Boss：透视显示 Boss 方框与距离、自瞄 / 子弹追踪对 Boss 生效、Boss 命中正常计入反馈\n· 测试调试新增「加速」：开启后移动速度提升 100%\n· 移动端新增第二个开火按钮（开火 II），设置页可切换为不显示不启用\n· 管理员后台删除账号 / 注销到期时同步真正删除 Unity 仪表盘中的 Player Identity 玩家账号",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.3/ZeroFrontier_Setup_2.7.3.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.3/ZeroFrontier_2.7.3.apk",
+  "windowsSha256": "8c99764d823fc5bfc69dc09927bdce295fc408003fbb3ae60f7a4487fe3e8bf6",
+  "androidSha256": "5310cd2533df3ca622c7c249b48f648f32835eee2370542d7d77a7d08cdce06e",
+  "publishedAt": 1798343176
 }

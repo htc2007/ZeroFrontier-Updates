@@ -1,11 +1,11 @@
 {
-  "versionCode": 20705,
-  "versionName": "2.7.5",
+  "versionCode": 20706,
+  "versionName": "2.7.6",
   "force": false,
-  "notes": "【本次更新 · v2.7.5】\n· 苏州幼专行动：Boss 只在校园围墙范围内实地生成，地图四周新增可见边界围墙\n· 苏州幼专行动：修复楼宇装饰窗 / 线脚共面与重复模型导致的闪烁、错乱显示\n· 登录自动每日签到 +1000 经验，个人信息红框区可查看执行者等级、赛季通行证与成就墙\n· 仓库左侧装备槽位列等比放大，支持从仓库直接拖动物品到槽位替换装备\n· 管理员删除 Unity 账号时同步清理该账号的 Cloud Save 云存档数据",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.5/ZeroFrontier_Setup_2.7.5.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.5/ZeroFrontier_2.7.5.apk",
-  "windowsSha256": "dd97143cef86a2eefdc2640eedf0695ad2a8d0751539a1af046d18e661aeee88",
-  "androidSha256": "34e3a0c32c844ce783225583b368f25a7b060a50e1a2adfe395c6b9b3e9c0446",
-  "publishedAt": 1798352331
+  "notes": "【本次更新 · v2.7.6】\n· 每次登录 admin 超级管理员账号后，自动同步 Unity 仪表盘玩家名单与 Cloud Save 云存档数据\n· 已在 Unity 仪表盘删除或已注销的账号，自动清理其 Cloud Save 键值（default/public/protected/private）与玩家文件\n· 管理员后台删除 / 注销到期的账号，登录后自动同步完成 Unity 账号、云存档与本机目录清理",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.6/ZeroFrontier_Setup_2.7.6.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.6/ZeroFrontier_2.7.6.apk",
+  "windowsSha256": "765d12ff62f4264ac8e29c00de35c7f1ebccf2f987bd27fef7a51f3b0a9a039c",
+  "androidSha256": "00a19237e31f6092ff879c3e8efdfe5e70e2d14d59ecbebab76c33e80cec8eef",
+  "publishedAt": 1798361976
 }

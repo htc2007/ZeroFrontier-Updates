@@ -1,11 +1,11 @@
 {
-  "versionCode": 20709,
-  "versionName": "2.7.9",
+  "versionCode": 20800,
+  "versionName": "2.8.0",
   "force": false,
-  "notes": "【本次更新 · v2.7.9】\n· 仓库装备槽位 UI 放大加高、拉开行距并支持上下滑动查看，修复槽位文字重叠与拖入替换易误触\n· 反作弊加固：余额改为服务端权威账本（Unity Cloud Code 记账 + Protected 云存档只读），客户端改钱/改存档不再生效\n· 登录新增安装包完整性 challenge：校验官方签名、整包/校验清单哈希与一次性 nonce，未通过将阻断进入游戏\n· Android 端启用整包 SHA-256 校验；移除反作弊配置总开关与正式包默认调试账号，资金常量清零",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.9/ZeroFrontier_Setup_2.7.9.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.9/ZeroFrontier_2.7.9.apk",
-  "windowsSha256": "7c8241a1d96781d45a5e24e29d4d94ad6cbcb1520fc7ceeb0554f4e6b8d0e780",
-  "androidSha256": "163efb485820d56602cdc85f0632ec92e0c357b33fedd3bf86e42d2b3fd633f7",
-  "publishedAt": 1798437787
+  "notes": "【本次更新 · v2.8.0】\n· 账号注销新增前置条件：申请注销前必须先解除当前账号的邮箱绑定，未解绑时无法提交注销申请\n· 设置 → 邮箱绑定新增「解绑邮箱」：向当前绑定邮箱发送验证码，校验通过后解除邮箱绑定并清除免验证信任\n· 注销申请弹窗实时向服务器确认邮箱状态：已绑定邮箱时按钮切换为「请先解绑邮箱」，点击直接进入解绑流程\n· 解绑邮箱后忘记密码不再可通过邮箱找回，下次登录也不再需要邮箱验证码",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.0/ZeroFrontier_Setup_2.8.0.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.0/ZeroFrontier_2.8.0.apk",
+  "windowsSha256": "cfa8505fe9bc29c157f4528f1b9e8dc10102013395adcb61fb51c82a945ab2a8",
+  "androidSha256": "ae3fe1761339b512a7226a6fe0f1608247030d37c0e7cf4ff98c338106883ee6",
+  "publishedAt": 1798440923
 }

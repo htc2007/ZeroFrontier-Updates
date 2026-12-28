@@ -1,11 +1,11 @@
 {
-  "versionCode": 20802,
-  "versionName": "2.8.2",
+  "versionCode": 20803,
+  "versionName": "2.8.3",
   "force": false,
-  "notes": "【本次更新 · v2.8.2】\n· 修复电脑端与移动端登录同一账号余额不一致：登录阶段服务端钱包余额直接写回账号档案，不再被本机旧余额或云端目录旧记录覆盖；钱包同步失败时禁止带着旧余额进入大厅\n· 修复移动端 admin 账号显示普通用户、等级错误：超级管理员身份以服务端钱包 isAdmin 为准并每次读取自动纠正\n· 修复移动端「记住账号密码」勾选后下次打开没有记住：整行放大为可点击按钮，勾选后下次打开登录页自动填好最近一次的账号密码",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.2/ZeroFrontier_Setup_2.8.2.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.2/ZeroFrontier_2.8.2.apk",
-  "windowsSha256": "3a822f4de10c8c979d0c74c32db466498693b2b126e8f313eafcb547479039e2",
-  "androidSha256": "2133e72f2c358fe8656a6b9e774286605935febe66647793cce38242e750ca43",
-  "publishedAt": 1798451096
+  "notes": "【本次更新 · v2.8.3】\n· 反作弊升级：服务端不再下发期望证书/哈希，PC 端联合校验 exe、UnityPlayer、Assembly-CSharp 与清单，改包/重签/改 libil2cpp 将无法通过完整性校验\n· 反作弊升级：安卓新增注入库、调试器附加、Frida、Xposed/LSPosed、GG 修改器等检测，PC 新增疑似作弊窗口与注入模块扫描；检出的作弊行为同步上报服务端标记风控\n· 删除服务端钱包单笔 200 万、单日净增 2000 万、余额上限 1 亿三项限额，仅保留余额不能为负的校验",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.3/ZeroFrontier_Setup_2.8.3.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.3/ZeroFrontier_2.8.3.apk",
+  "windowsSha256": "59e8dc9f2176a25143c5a9e67e94bf04edaf324f08f866331f9b8597f197c41f",
+  "androidSha256": "775289bb6bfb90056fac183b2c558b29ea19a12732a64812ef77ac78be9e92ce",
+  "publishedAt": 1798452899
 }

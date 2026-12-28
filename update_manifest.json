@@ -1,11 +1,11 @@
 {
-  "versionCode": 20803,
-  "versionName": "2.8.3",
+  "versionCode": 20804,
+  "versionName": "2.8.4",
   "force": false,
-  "notes": "【本次更新 · v2.8.3】\n· 反作弊升级：服务端不再下发期望证书/哈希，PC 端联合校验 exe、UnityPlayer、Assembly-CSharp 与清单，改包/重签/改 libil2cpp 将无法通过完整性校验\n· 反作弊升级：安卓新增注入库、调试器附加、Frida、Xposed/LSPosed、GG 修改器等检测，PC 新增疑似作弊窗口与注入模块扫描；检出的作弊行为同步上报服务端标记风控\n· 删除服务端钱包单笔 200 万、单日净增 2000 万、余额上限 1 亿三项限额，仅保留余额不能为负的校验",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.3/ZeroFrontier_Setup_2.8.3.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.3/ZeroFrontier_2.8.3.apk",
-  "windowsSha256": "59e8dc9f2176a25143c5a9e67e94bf04edaf324f08f866331f9b8597f197c41f",
-  "androidSha256": "775289bb6bfb90056fac183b2c558b29ea19a12732a64812ef77ac78be9e92ce",
-  "publishedAt": 1798452899
+  "notes": "【本次更新 · v2.8.4】\n· 修复同名重新注册的新账号继承旧注销状态的问题：新账号不再被旧云快照/旧公开目录写回「注销中」，管理后台显示与云端身份一致\n· 修复电脑端版本基线不一致时只报错不弹更新面板的问题，并加强更新流程：更新器按游戏实际安装目录覆盖，电脑端登录异常时自动弹出更新提示\n· 修复出售仓库物品/领取管理员邮件后切换界面仓库价值回退：仓库/背包/安全箱冲突合并改为以最新操作为准，不再复活已出售物品\n· 更新下载增加无进度检测、单线路自动重试与防重复下载，降低更新下载偶发失败概率\n· 移动端/电脑端点击部署地图校验不通过时，在部署页内直接显示可见原因（不再只弹被遮住的大厅提示）",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.4/ZeroFrontier_Setup_2.8.4.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.4/ZeroFrontier_2.8.4.apk",
+  "windowsSha256": "3bdbef7abb1cd9e005b4153edd558fa16cdcc399d929c4acc3734ff6ea83461a",
+  "androidSha256": "0a0533de29181e0355ca119872373920f7b1b13f791fc753858cee2ee5eec246",
+  "publishedAt": 1798455391
 }

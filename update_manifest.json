@@ -1,11 +1,11 @@
 {
-  "versionCode": 20804,
-  "versionName": "2.8.4",
+  "versionCode": 20805,
+  "versionName": "2.8.5",
   "force": false,
-  "notes": "【本次更新 · v2.8.4】\n· 修复同名重新注册的新账号继承旧注销状态的问题：新账号不再被旧云快照/旧公开目录写回「注销中」，管理后台显示与云端身份一致\n· 修复电脑端版本基线不一致时只报错不弹更新面板的问题，并加强更新流程：更新器按游戏实际安装目录覆盖，电脑端登录异常时自动弹出更新提示\n· 修复出售仓库物品/领取管理员邮件后切换界面仓库价值回退：仓库/背包/安全箱冲突合并改为以最新操作为准，不再复活已出售物品\n· 更新下载增加无进度检测、单线路自动重试与防重复下载，降低更新下载偶发失败概率\n· 移动端/电脑端点击部署地图校验不通过时，在部署页内直接显示可见原因（不再只弹被遮住的大厅提示）",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.4/ZeroFrontier_Setup_2.8.4.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.4/ZeroFrontier_2.8.4.apk",
-  "windowsSha256": "3bdbef7abb1cd9e005b4153edd558fa16cdcc399d929c4acc3734ff6ea83461a",
-  "androidSha256": "0a0533de29181e0355ca119872373920f7b1b13f791fc753858cee2ee5eec246",
-  "publishedAt": 1798455391
+  "notes": "【本次更新 · v2.8.5】\n· 修复出售仓库物品 / 领取管理员邮件附件后刷新或切换界面仓库价值回退：本地修改同步期间不再被旧云端快照覆盖，仓库/钱包回调不再触发旧缓存重载\n· 管理员后台实时同步 Unity 玩家与云存档名单：在 Unity 仪表盘删除玩家信息后，后台账号列表自动移除并清理本机残留账号（无需等待 5 分钟或重新登录）",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.5/ZeroFrontier_Setup_2.8.5.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.5/ZeroFrontier_2.8.5.apk",
+  "windowsSha256": "30a9d6274c5a3e711cca2aea2ad4c22c8a9c6bccee0b14495f3ea9b8c50faadb",
+  "androidSha256": "a72adf11d731cb951f41f089e9e970a1eb27a296eabfac51d91fa901691eb298",
+  "publishedAt": 1798457630
 }

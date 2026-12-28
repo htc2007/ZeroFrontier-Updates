@@ -1,7 +1,7 @@
 {
   "projectId": "8ab00740-a4a1-4564-bd9d-7e9c4578641b",
-  "updatedAt": 1798453604,
-  "count": 4,
+  "updatedAt": 1798491606,
+  "count": 3,
   "players": [
     {
       "id": "5YYF0qZ6MM4PZrQPk9EnrACaLP3W",
@@ -9,7 +9,7 @@
       "displayName": "",
       "disabled": false,
       "createdAt": 1797503072,
-      "lastLoginAt": 1798453475
+      "lastLoginAt": 1798470040
     },
     {
       "id": "Nt5Slll0zqa52LaI3si0UjfKYlaV",
@@ -20,20 +20,12 @@
       "lastLoginAt": 1798449370
     },
     {
-      "id": "oMgyDSkKjn9qhmWBryJe5F36EAgq",
-      "username": "zfbindprobe2710",
-      "displayName": "",
-      "disabled": false,
-      "createdAt": 1798440184,
-      "lastLoginAt": 1798440184
-    },
-    {
       "id": "ol4xDBMlw6yJJC80WwN4naOAiGhN",
       "username": "demo",
       "displayName": "",
       "disabled": false,
       "createdAt": 1797503960,
-      "lastLoginAt": 1798453328
+      "lastLoginAt": 1798466908
     }
   ]
 }

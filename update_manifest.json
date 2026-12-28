@@ -1,11 +1,11 @@
 {
-  "versionCode": 20801,
-  "versionName": "2.8.1",
+  "versionCode": 20802,
+  "versionName": "2.8.2",
   "force": false,
-  "notes": "【本次更新 · v2.8.1】\n· 修复电脑端与移动端登录同一账号却进入不同账号的问题\n· 快捷登录严格校验 Unity Cloud 会话归属，禁止复用上一账号的缓存会话；账号尚未绑定云身份时必须输入密码登录\n· 本地记录的云身份与云端认证不一致时，自动清理旧绑定与旧本机档案，以云端规范存档恢复同一账号\n· 禁止两个本地账号共用同一个 Unity Cloud 玩家 ID，避免同名账号把另一账号的进度带入云端",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.1/ZeroFrontier_Setup_2.8.1.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.1/ZeroFrontier_2.8.1.apk",
-  "windowsSha256": "05092b0a138d06a7e23a006a8dc226a751ce5dfd23915d5725f2a0e5862cb8d6",
-  "androidSha256": "b330ac1a617cd19a263af60690270b828b7bd22d218c75edae1e4a0edd65bc20",
-  "publishedAt": 1798444768
+  "notes": "【本次更新 · v2.8.2】\n· 修复电脑端与移动端登录同一账号余额不一致：登录阶段服务端钱包余额直接写回账号档案，不再被本机旧余额或云端目录旧记录覆盖；钱包同步失败时禁止带着旧余额进入大厅\n· 修复移动端 admin 账号显示普通用户、等级错误：超级管理员身份以服务端钱包 isAdmin 为准并每次读取自动纠正\n· 修复移动端「记住账号密码」勾选后下次打开没有记住：整行放大为可点击按钮，勾选后下次打开登录页自动填好最近一次的账号密码",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.2/ZeroFrontier_Setup_2.8.2.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.2/ZeroFrontier_2.8.2.apk",
+  "windowsSha256": "3a822f4de10c8c979d0c74c32db466498693b2b126e8f313eafcb547479039e2",
+  "androidSha256": "2133e72f2c358fe8656a6b9e774286605935febe66647793cce38242e750ca43",
+  "publishedAt": 1798451096
 }

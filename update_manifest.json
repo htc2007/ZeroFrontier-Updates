@@ -1,11 +1,11 @@
 {
-  "versionCode": 20707,
-  "versionName": "2.7.7",
+  "versionCode": 20708,
+  "versionName": "2.7.8",
   "force": false,
-  "notes": "【本次更新 · v2.7.7】\n· 修复同名账号删除后重新注册，新账号邮件页仍显示旧账号开荒邮件、旧周报等记录的问题\n· 同名重新注册时自动清空旧账号残留在本机的仓库、配装、任务、成就、点券与邮件状态\n· 新账号只显示注册之后收到的系统邮件，旧账号的定向邮件不会再继承给新账号\n· 修复新账号仓库被误补旧初始物资（一级房卡、干电池组）的问题\n· 修复同名重新注册的新账号被旧账号删除墓碑误判拦截登录的问题",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.7/ZeroFrontier_Setup_2.7.7.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.7/ZeroFrontier_2.7.7.apk",
-  "windowsSha256": "ec45f9419272392aeedf4fd775019944b94d23946ec28dc0aa5f15f306bc5280",
-  "androidSha256": "f8195085f0fb91bdb0e88ac245b6af79e6aba0e4ded4b3e403442776f8a7c0b7",
-  "publishedAt": 1798366039
+  "notes": "【本次更新 · v2.7.8】\n· 苏州幼专校园地图同步至游戏最新版：精细外立面、窗梃窗台、入口雨棚、屋面设备、沙坑、八道田径场、东门与立体驳岸全部更新\n· 保留校园楼宇可进入室内与可开关大门，外观使用最新 MAP mod 精细模型\n· 新增 MAP mod → 游戏工程校园地图自动检测同步，PC / Android 打包前自动同步最新地图\n· 移动端同步上架「苏州幼专 · 校园行动」地图，行动区域超过 4 张时支持翻页查看全部地图\n· 继续保留同名账号重新注册从零开始等上一版修复",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.8/ZeroFrontier_Setup_2.7.8.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.8/ZeroFrontier_2.7.8.apk",
+  "windowsSha256": "eaee7f33fe879467260fc65e2632cdc9bb342860a32cef38788478f7a9de7861",
+  "androidSha256": "ef3269647d62eeceb8b43f06c092d6374c1e2e5101b529b8367713d98a05e26e",
+  "publishedAt": 1798431842
 }

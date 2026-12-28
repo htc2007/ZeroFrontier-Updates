@@ -1,11 +1,11 @@
 {
-  "versionCode": 20708,
-  "versionName": "2.7.8",
+  "versionCode": 20709,
+  "versionName": "2.7.9",
   "force": false,
-  "notes": "【本次更新 · v2.7.8】\n· 苏州幼专校园地图同步至游戏最新版：精细外立面、窗梃窗台、入口雨棚、屋面设备、沙坑、八道田径场、东门与立体驳岸全部更新\n· 保留校园楼宇可进入室内与可开关大门，外观使用最新 MAP mod 精细模型\n· 新增 MAP mod → 游戏工程校园地图自动检测同步，PC / Android 打包前自动同步最新地图\n· 移动端同步上架「苏州幼专 · 校园行动」地图，行动区域超过 4 张时支持翻页查看全部地图\n· 继续保留同名账号重新注册从零开始等上一版修复",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.8/ZeroFrontier_Setup_2.7.8.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.8/ZeroFrontier_2.7.8.apk",
-  "windowsSha256": "eaee7f33fe879467260fc65e2632cdc9bb342860a32cef38788478f7a9de7861",
-  "androidSha256": "ef3269647d62eeceb8b43f06c092d6374c1e2e5101b529b8367713d98a05e26e",
-  "publishedAt": 1798431842
+  "notes": "【本次更新 · v2.7.9】\n· 仓库装备槽位 UI 放大加高、拉开行距并支持上下滑动查看，修复槽位文字重叠与拖入替换易误触\n· 反作弊加固：余额改为服务端权威账本（Unity Cloud Code 记账 + Protected 云存档只读），客户端改钱/改存档不再生效\n· 登录新增安装包完整性 challenge：校验官方签名、整包/校验清单哈希与一次性 nonce，未通过将阻断进入游戏\n· Android 端启用整包 SHA-256 校验；移除反作弊配置总开关与正式包默认调试账号，资金常量清零",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.9/ZeroFrontier_Setup_2.7.9.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.7.9/ZeroFrontier_2.7.9.apk",
+  "windowsSha256": "7c8241a1d96781d45a5e24e29d4d94ad6cbcb1520fc7ceeb0554f4e6b8d0e780",
+  "androidSha256": "163efb485820d56602cdc85f0632ec92e0c357b33fedd3bf86e42d2b3fd633f7",
+  "publishedAt": 1798437787
 }

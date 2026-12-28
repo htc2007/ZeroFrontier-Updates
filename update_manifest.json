@@ -1,11 +1,11 @@
 {
-  "versionCode": 20800,
-  "versionName": "2.8.0",
+  "versionCode": 20801,
+  "versionName": "2.8.1",
   "force": false,
-  "notes": "【本次更新 · v2.8.0】\n· 账号注销新增前置条件：申请注销前必须先解除当前账号的邮箱绑定，未解绑时无法提交注销申请\n· 设置 → 邮箱绑定新增「解绑邮箱」：向当前绑定邮箱发送验证码，校验通过后解除邮箱绑定并清除免验证信任\n· 注销申请弹窗实时向服务器确认邮箱状态：已绑定邮箱时按钮切换为「请先解绑邮箱」，点击直接进入解绑流程\n· 解绑邮箱后忘记密码不再可通过邮箱找回，下次登录也不再需要邮箱验证码",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.0/ZeroFrontier_Setup_2.8.0.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.0/ZeroFrontier_2.8.0.apk",
-  "windowsSha256": "cfa8505fe9bc29c157f4528f1b9e8dc10102013395adcb61fb51c82a945ab2a8",
-  "androidSha256": "ae3fe1761339b512a7226a6fe0f1608247030d37c0e7cf4ff98c338106883ee6",
-  "publishedAt": 1798440923
+  "notes": "【本次更新 · v2.8.1】\n· 修复电脑端与移动端登录同一账号却进入不同账号的问题\n· 快捷登录严格校验 Unity Cloud 会话归属，禁止复用上一账号的缓存会话；账号尚未绑定云身份时必须输入密码登录\n· 本地记录的云身份与云端认证不一致时，自动清理旧绑定与旧本机档案，以云端规范存档恢复同一账号\n· 禁止两个本地账号共用同一个 Unity Cloud 玩家 ID，避免同名账号把另一账号的进度带入云端",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.1/ZeroFrontier_Setup_2.8.1.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.1/ZeroFrontier_2.8.1.apk",
+  "windowsSha256": "05092b0a138d06a7e23a006a8dc226a751ce5dfd23915d5725f2a0e5862cb8d6",
+  "androidSha256": "b330ac1a617cd19a263af60690270b828b7bd22d218c75edae1e4a0edd65bc20",
+  "publishedAt": 1798444768
 }

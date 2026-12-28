@@ -1,11 +1,11 @@
 {
-  "versionCode": 20806,
-  "versionName": "2.8.6",
+  "versionCode": 20807,
+  "versionName": "2.8.7",
   "force": false,
-  "notes": "【本次更新 · v2.8.6】\n· 修复点击「部署行动」后双端无反应、移动端进入地图卡死：苏州幼专校园图改用轻量化合并资源（加载从约 64 秒降至约 1 秒），部署时新增「正在部署」加载提示\n· 修复进入苏州幼专校园图后左上角地图名仍显示「裂谷科研区」的问题",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.6/ZeroFrontier_Setup_2.8.6.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.6/ZeroFrontier_2.8.6.apk",
-  "windowsSha256": "52f4bea5e38f393b72a4465858c4225f65c7a5a9e32b40657198c29b845aea6b",
-  "androidSha256": "c22df5da175867fc9e107e5af196ec5df28012c9d9b3d532b769ebb5212ea65d",
-  "publishedAt": 1798463180
+  "notes": "【本次更新 · v2.8.7】\n· 非官方安装包、安装包签名校验失败、文件哈希校验失败、客户端完整性校验异常统一使用「账号异常」全屏提醒模板，不再只在登录框显示一行红字\n· 客户端版本与服务端完整性基线不一致时继续自动弹出更新界面，并可通过「检查更新」按钮重新拉起",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.7/ZeroFrontier_Setup_2.8.7.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.7/ZeroFrontier_2.8.7.apk",
+  "windowsSha256": "70fa74180afb6e5c93bda6b218261d2cd92bfb8c2471926e3887ef3ae39e3442",
+  "androidSha256": "4b10c12475d950e9e0f65ee9fb787d095bc4eb2f9c6148f61dab18d8731eef97",
+  "publishedAt": 1798464650
 }

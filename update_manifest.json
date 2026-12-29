@@ -1,11 +1,11 @@
 {
-  "versionCode": 20808,
-  "versionName": "2.8.8",
+  "versionCode": 20809,
+  "versionName": "2.8.9",
   "force": false,
-  "notes": "【本次更新 · v2.8.8】\n· 修复仓库出售后切换界面零界币回退：服务端拒绝入账时不再静默覆盖余额，物品自动退回仓库并提示原因；官方客户端完整性校验通过后自动解除历史校验失败导致的风控标记\n· 客户端云存档不再携带账号余额键，避免旧快照覆盖当前零界币",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.8/ZeroFrontier_Setup_2.8.8.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.8/ZeroFrontier_2.8.8.apk",
-  "windowsSha256": "7ded33eb6403b43133ff634863df03fd608cb804a6e30077331907f7bd38aa15",
-  "androidSha256": "cf62eac9fd726729cd67b558304f5f01834d5f126ff6aa5eacfaec0b8d497357",
-  "publishedAt": 1798467088
+  "notes": "【本次更新 · v2.8.9】\n· 服务端唯一账本：余额、发币、扣款、定价全部迁移到 Cloud Code；购买只传 itemId + 数量 + 幂等单号，服务端查价/校验/原子扣款/写流水并返回新余额\n· 新号 5000 万初始币改由服务端发放并写入流水备注；客户端不再赋初始余额，也不再读写 ds_bank 作为权威，本地缓存仅用于渲染\n· 反作弊改为服务端校验：一次性 nonce + Google Play Integrity 服务端 decodeIntegrityToken，签发短时会话；所有敏感接口与版本门禁均由服务端拒绝，不再接受客户端哈希/HMAC 自证\n· 服务端记录资金流水与异常曲线（新号大额消费、单日异常收益、余额与账本不符）进入人工复核；客户端反作弊上报只作辅助线索",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.9/ZeroFrontier_Setup_2.8.9.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.9/ZeroFrontier_2.8.9.apk",
+  "windowsSha256": "39ef0346a532cb539b03c4922a850e56d6681413c2166b3e311d640d5f3dd7b0",
+  "androidSha256": "f47ac680672617df187b09057eb6c135d4a2e4e5d83daecee11ee2c79c366aff",
+  "publishedAt": 1798518380
 }

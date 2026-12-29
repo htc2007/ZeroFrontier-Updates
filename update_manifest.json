@@ -1,11 +1,11 @@
 {
-  "versionCode": 20809,
-  "versionName": "2.8.9",
+  "versionCode": 20900,
+  "versionName": "2.9.0",
   "force": false,
-  "notes": "【本次更新 · v2.8.9】\n· 服务端唯一账本：余额、发币、扣款、定价全部迁移到 Cloud Code；购买只传 itemId + 数量 + 幂等单号，服务端查价/校验/原子扣款/写流水并返回新余额\n· 新号 5000 万初始币改由服务端发放并写入流水备注；客户端不再赋初始余额，也不再读写 ds_bank 作为权威，本地缓存仅用于渲染\n· 反作弊改为服务端校验：一次性 nonce + Google Play Integrity 服务端 decodeIntegrityToken，签发短时会话；所有敏感接口与版本门禁均由服务端拒绝，不再接受客户端哈希/HMAC 自证\n· 服务端记录资金流水与异常曲线（新号大额消费、单日异常收益、余额与账本不符）进入人工复核；客户端反作弊上报只作辅助线索",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.9/ZeroFrontier_Setup_2.8.9.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.8.9/ZeroFrontier_2.8.9.apk",
-  "windowsSha256": "39ef0346a532cb539b03c4922a850e56d6681413c2166b3e311d640d5f3dd7b0",
-  "androidSha256": "f47ac680672617df187b09057eb6c135d4a2e4e5d83daecee11ee2c79c366aff",
-  "publishedAt": 1798518380
+  "notes": "【本次更新 · v2.9.0】\n· 新号初始资金改为 50 万零界币，仅由服务端首次发放一次并写入账本流水；修复初始化余额被重复累加的问题\n· 新增 ZF Shroud 项目专属加固：Windows/Android 反调试、反注入、硬件断点与可执行代码段校验，会话验证加入与 nonce/设备/版本绑定的项目专属 HMAC，被调试或注入时服务端拒绝会话\n· 新增 ZFVault 资源加密：原 Resources 资源打包为 AES-256-CBC + HMAC-SHA256 的加密资源包，运行期校验完整后内存解密加载\n· 新增构建期 IL 代码混淆：Windows 发布前自动混淆非 Unity 内部类型与私有成员，保留 Unity 生命周期、序列化类型和运行时初始化回调\n· 服务端校验收紧：仅接受精确版本 2.9.0，会话 15 分钟、挑战 3 分钟有效且每分钟限 12 次；校验设备指纹一致；高危作弊上报立即吊销会话；旧客户端自证接口继续拒绝",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.0/ZeroFrontier_Setup_2.9.0.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.0/ZeroFrontier_2.9.0.apk",
+  "windowsSha256": "85afd759f8fb2775ac5a451bac269548f75c1b20690ed803cb40b423654b389b",
+  "androidSha256": "61aad36a5d8a5f4e35041676af42c83e3c470e2f61f7c2d901809d2edc07c63b",
+  "publishedAt": 1798522349
 }

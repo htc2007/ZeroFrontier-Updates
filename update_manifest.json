@@ -1,11 +1,11 @@
 {
-  "versionCode": 20901,
-  "versionName": "2.9.1",
+  "versionCode": 20902,
+  "versionName": "2.9.2",
   "force": false,
-  "notes": "【本次更新 · v2.9.1】\n· 修复仓库出售提示「服务端库存中没有足够物品」：仓库每次变更及出售前自动把本机仓库快照同步到服务端库存，撤离带出/邮件/兑换码/抽奖/鉴定所得均可正常出售\n· 出售请求加入幂等单号复用：网络超时或丢失响应后重试不会重复扣库存，也不会漏记到账\n· 保持新号初始资金 50 万零界币、服务端唯一账本与 ZF Shroud 加固",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.1/ZeroFrontier_Setup_2.9.1.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.1/ZeroFrontier_2.9.1.apk",
-  "windowsSha256": "26f25b420bb40218c852a86bced20e35076fc9e261b1993db0e82fd05f6b022e",
-  "androidSha256": "2391e57434c876110c7f1c696f7e388edda0b73ae031bf5890da01f66941920c",
-  "publishedAt": 1798542381
+  "notes": "【本次更新 · v2.9.2】\n· 修复「苏州幼专 · 校园行动」大量建筑模型穿模/错位/显示异常：楼宇室内、门洞与碰撞改为实时读取官方 CAD 校园布局，与 53 栋精细外壳逐一对齐\n· 新增馥园北排/南排两栋楼宇的室内与碰撞，移除已取消的馨园C7/EAST_B3旧碰撞，楼板边缘内收避免与外壳共面闪烁\n· 同步修复电脑端与安卓端校园地图加载与建筑碰撞\n· 修正自动更新安装包的程序集嵌入，保持新号初始资金 50 万零界币、服务端唯一账本与 ZF Shroud 加固",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.2/ZeroFrontier_Setup_2.9.2.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.2/ZeroFrontier_2.9.2.apk",
+  "windowsSha256": "10c3c8ca1d163518b11e9030f125e46ebc85abb8c766cf64d842246292bdbcad",
+  "androidSha256": "3bd49fd562981365d26271c77af9e10bcc88a0afc1bcbbae4b84b804439b13ba",
+  "publishedAt": 1798546418
 }

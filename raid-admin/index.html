@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZeroFrontier 对局检索 · 超级管理员后台</title>
+<style>
+  :root{
+    --bg:#0b0f0d; --panel:#111713; --panel2:#0e1411; --line:#233028;
+    --text:#dfe9df; --muted:#829486; --cyan:#4fdcf2; --amber:#f2c14e; --red:#ff6b5e; --green:#63e08b;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:radial-gradient(1200px 700px at 20% -10%,#15241d 0%,var(--bg) 55%);color:var(--text);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;min-height:100%}
+  a{color:var(--cyan)}
+  .wrap{max-width:1280px;margin:0 auto;padding:26px 20px 60px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:16px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{width:38px;height:38px;border:1px solid var(--cyan);color:var(--cyan);display:flex;align-items:center;justify-content:center;font-weight:800;letter-spacing:1px;background:rgba(79,220,242,.08)}
+  h1{font-size:20px;margin:0;letter-spacing:.5px}
+  .sub{font-size:12px;color:var(--muted);margin-top:3px}
+  .pill{font-size:12px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted);white-space:nowrap}
+  .pill.on{color:var(--green);border-color:rgba(99,224,139,.45)}
+  .pill.off{color:var(--red);border-color:rgba(255,107,94,.45)}
+  .card{background:linear-gradient(180deg,var(--panel) 0%,var(--panel2) 100%);border:1px solid var(--line);border-radius:4px;padding:18px;margin-top:18px}
+  .login{max-width:470px;margin:56px auto 0}
+  label{display:block;color:var(--muted);font-size:12px;margin:12px 0 6px;letter-spacing:.5px}
+  input{width:100%;background:#0a0f0c;border:1px solid #2a3a30;color:var(--text);padding:11px 12px;font-size:15px;border-radius:3px;outline:none}
+  input:focus{border-color:var(--cyan);box-shadow:0 0 0 2px rgba(79,220,242,.12)}
+  button{background:rgba(79,220,242,.12);border:1px solid rgba(79,220,242,.55);color:#c9f7ff;padding:11px 18px;font-size:14px;border-radius:3px;cursor:pointer;letter-spacing:.5px}
+  button:hover{background:rgba(79,220,242,.2)}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  button.amber{border-color:rgba(242,193,78,.55);color:#ffe7a6;background:rgba(242,193,78,.1)}
+  .row{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+  .row > .grow{flex:1;min-width:240px}
+  .msg{font-size:13px;color:var(--amber);margin-top:10px;min-height:18px;word-break:break-word}
+  .err{color:var(--red)}
+  .grid{display:grid;grid-template-columns:1.25fr .9fr;gap:18px;margin-top:18px}
+  @media(max-width:920px){.grid{grid-template-columns:1fr}}
+  h2{font-size:15px;margin:0 0 12px;color:#dcebdd;letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:3px;height:14px;background:var(--cyan);display:inline-block}
+  .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 16px}
+  .f{border-bottom:1px dashed #1f2b23;padding-bottom:7px}
+  .f .k{font-size:11px;color:var(--muted)}
+  .f .v{font-size:15px;margin-top:3px;word-break:break-all}
+  .code{font-family:Consolas,"Courier New",monospace;letter-spacing:1px;color:var(--cyan);font-size:19px;font-weight:700}
+  .screen{position:relative;background:#050806;border:1px solid #24352b;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .screen img{width:100%;height:100%;object-fit:contain;display:none;background:#000}
+  .screen .empty{color:#4d6153;font-size:13px;padding:20px;text-align:center;line-height:1.7}
+  .livebadge{position:absolute;left:10px;top:10px;font-size:11px;padding:3px 8px;border-radius:2px;background:rgba(0,0,0,.62);color:var(--muted);border:1px solid #2a3a30;letter-spacing:.5px}
+  .livebadge.on{color:#ffd9d5;border-color:rgba(255,107,94,.6);background:rgba(120,15,10,.72)}
+  .livebadge.on::before{content:"● ";color:#ff5a4c}
+  .meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px;margin-top:8px;flex-wrap:wrap}
+  .recent{max-height:360px;overflow:auto;margin-top:6px}
+  .ritem{display:grid;grid-template-columns:118px 74px 1fr 140px;gap:8px;padding:8px 6px;border-bottom:1px solid #1b261f;font-size:12px;cursor:pointer}
+  .ritem:hover{background:rgba(79,220,242,.06)}
+  .ritem .c{font-family:Consolas,monospace;color:var(--cyan);letter-spacing:.5px}
+  .ritem .s-live{color:var(--red)} .ritem .s-extracted{color:var(--green)} .ritem .s-aborted,.ritem .s-ended{color:var(--muted)}
+  .hint{font-size:12px;color:var(--muted);line-height:1.7}
+  .hidden{display:none!important}
+  .foot{margin-top:26px;color:#4c5e51;font-size:11px;text-align:center;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">ZF</div>
+      <div>
+        <h1>ZeroFrontier 对局检索后台</h1>
+        <div class="sub">15 位对局特征码 · 对局记录 · 实时对局画面（超级管理员专用）</div>
+      </div>
+    </div>
+    <div id="authPill" class="pill">未登录</div>
+  </header>
+
+  <section id="loginView" class="card login">
+    <h2>超级管理员登录</h2>
+    <div class="hint">使用 ZeroFrontier 超级管理员账号登录。登录凭据只发送至 Unity Player Auth，用于换取短期访问令牌；仅超级管理员账号可查询对局记录与实时画面。</div>
+    <label>管理员账号</label>
+    <input id="username" autocomplete="username" placeholder="例如 admin">
+    <label>密码</label>
+    <input id="password" type="password" autocomplete="current-password" placeholder="输入登录密码">
+    <div style="margin-top:16px"><button id="loginBtn" style="width:100%">登 录</button></div>
+    <div id="loginMsg" class="msg"></div>
+  </section>
+
+  <section id="appView" class="hidden">
+    <div class="card">
+      <h2>按特征码查询</h2>
+      <div class="row">
+        <div class="grow">
+          <label>对局特征码（15 位大写字母 + 数字混合）</label>
+          <input id="codeInput" maxlength="18" class="code" placeholder="例如 K7M2Q9X4TP8WZ3A" style="text-transform:uppercase">
+        </div>
+        <button id="searchBtn">查 询 对 局</button>
+        <button id="recentBtn" class="amber">最近对局</button>
+        <button id="logoutBtn" style="border-color:#39443c;color:#9fb0a2;background:transparent">退出</button>
+      </div>
+      <div id="searchMsg" class="msg"></div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <div class="card" style="margin-top:0">
+          <h2>对局记录</h2>
+          <div id="recordEmpty" class="hint">输入特征码后点击「查询对局」，这里会显示该局的玩家、地图、难度、时间、击杀、战利品与结束原因。</div>
+          <div id="recordBox" class="hidden">
+            <div class="code" id="recCode"></div>
+            <div class="fields" id="recFields" style="margin-top:12px"></div>
+            <div id="recReason" class="hint" style="margin-top:10px"></div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>最近对局</h2>
+          <div id="recentBox" class="recent"><div class="hint">点击「最近对局」加载；点击任意一行可按该局特征码打开记录与实时画面。</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="margin-top:0">
+          <h2>实时对局画面</h2>
+          <div class="screen">
+            <div class="livebadge" id="liveBadge">等待对局</div>
+            <div class="empty" id="screenEmpty">查询一局行动后，这里会以约 1 帧/秒展示该局上报的实时画面。<br>画面只保存在游戏后台，不对外公开。</div>
+            <img id="liveImg" alt="实时对局画面">
+          </div>
+          <div class="meta">
+            <span id="frameInfo">帧号 — · —</span>
+            <span id="frameTime">最近更新 —</span>
+          </div>
+          <div class="hint" style="margin-top:10px">局内每秒左右上报一帧 480×270 JPEG；对局结束或超过 20 秒无新帧时显示为离线，并保留最后一帧。</div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">ZeroFrontier 零界边境 · 对局检索后台 · 数据来源 Unity Cloud Code（zfemail）</div>
+  </section>
+</div>
+
+<script>
+(function(){
+  const PROJECT_ID = "8ab00740-a4a1-4564-bd9d-7e9c4578641b";
+  const AUTH_URL = "https://player-auth.services.api.unity.com/v1/authentication/usernamepassword/sign-in";
+  const CC_BASE = "https://cloud-code.services.api.unity.com/v1/projects/" + PROJECT_ID + "/modules/zfemail/";
+  const state = {
+    token: "", tokenExpires: 0, username: "", password: "",
+    code: "", record: null, live: null, lastSeq: -1, pollTimer: null, querying: false, listTimer: null
+  };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  function setMsg(el, text, isErr){
+    el.textContent = text || "";
+    el.className = "msg" + (isErr ? " err" : "");
+  }
+
+  async function cloudPassword(username, password){
+    const raw = "ZeroFrontier|" + String(username || "").trim().toLowerCase() + "|" + String(password || "");
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(raw));
+    const bytes = new Uint8Array(buf);
+    let hex = "";
+    for (let i = 0; i < 10; i++) hex += bytes[i].toString(16).padStart(2, "0");
+    return "Zf_" + hex + "aA2!";
+  }
+
+  async function login(username, password){
+    const cloudPass = await cloudPassword(username, password);
+    const resp = await fetch(AUTH_URL, {
+      method: "POST",
+      headers: {"Content-Type": "application/json", "ProjectId": PROJECT_ID},
+      body: JSON.stringify({username: String(username || "").trim(), password: cloudPass})
+    });
+    const text = await resp.text();
+    let data = null;
+    try { data = JSON.parse(text); } catch (e) {}
+    if (!resp.ok || !data) {
+      let detail = (data && (data.detail || data.message || data.title || data.error)) || ("HTTP " + resp.status);
+      if (typeof detail === "object") detail = JSON.stringify(detail);
+      throw new Error("登录失败：" + detail);
+    }
+    const token = data.idToken || data.accessToken || data.token || "";
+    if (!token) throw new Error("登录失败：未返回访问令牌");
+    return {token, expires: Date.now() + 55 * 60 * 1000, userId: (data.user && data.user.id) || data.userId || ""};
+  }
+
+  async function ensureToken(){
+    if (state.token && Date.now() < state.tokenExpires) return state.token;
+    if (!state.username || !state.password) throw new Error("登录已过期，请重新登录");
+    const s = await login(state.username, state.password);
+    state.token = s.token; state.tokenExpires = s.expires;
+    return state.token;
+  }
+
+  async function callCloud(fn, params){
+    const token = await ensureToken();
+    const resp = await fetch(CC_BASE + fn, {
+      method: "POST",
+      headers: {"Content-Type": "application/json", "Authorization": "Bearer " + token},
+      body: JSON.stringify({params: params || {}})
+    });
+    const text = await resp.text();
+    let data = null;
+    try { data = JSON.parse(text); } catch (e) {}
+    if (!resp.ok || !data) {
+      let detail = (data && (data.detail || data.message || data.title)) || ("HTTP " + resp.status);
+      throw new Error(typeof detail === "string" ? detail : JSON.stringify(detail));
+    }
+    const out = data.output || data;
+    if (!out || out.ok !== true) throw new Error((out && out.message) || "查询失败");
+    return out;
+  }
+
+  function showApp(logged){
+    $("loginView").classList.toggle("hidden", logged);
+    $("appView").classList.toggle("hidden", !logged);
+    $("authPill").textContent = logged ? ("已登录 · " + state.username) : "未登录";
+    $("authPill").className = "pill " + (logged ? "on" : "");
+  }
+
+  function fmtTime(unix){
+    if (!unix) return "—";
+    const d = new Date(Number(unix) * 1000);
+    const p = n => String(n).padStart(2, "0");
+    return d.getFullYear() + "-" + p(d.getMonth()+1) + "-" + p(d.getDate()) + " " + p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+  }
+  function fmtDur(sec){
+    sec = Math.max(0, Number(sec) || 0);
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  }
+  function statusText(s){
+    switch ((s || "").toLowerCase()) {
+      case "live": return "进行中";
+      case "extracted": return "已撤离";
+      case "aborted": return "已中止 / 阵亡";
+      case "ended": return "已结束";
+      default: return s || "—";
+    }
+  }
+  function money(n){ return "¥" + Number(n || 0).toLocaleString("zh-CN"); }
+
+  function stopPolling(){
+    if (state.pollTimer) { clearInterval(state.pollTimer); state.pollTimer = null; }
+  }
+  function resetLive(){
+    state.live = null; state.lastSeq = -1;
+    $("liveImg").style.display = "none";
+    $("liveImg").removeAttribute("src");
+    $("screenEmpty").style.display = "block";
+    $("liveBadge").textContent = "等待对局";
+    $("liveBadge").className = "livebadge";
+    $("frameInfo").textContent = "帧号 — · —";
+    $("frameTime").textContent = "最近更新 —";
+  }
+
+  function renderRecord(rec){
+    state.record = rec;
+    $("recordEmpty").classList.add("hidden");
+    $("recordBox").classList.remove("hidden");
+    $("recCode").textContent = rec.Code || state.code;
+    const live = state.live;
+    const fields = [
+      ["状态", statusText(rec.Status)],
+      ["玩家 / 平台", (rec.Player || "—") + " · " + (rec.Platform || "—")],
+      ["地图", rec.Map || "—"],
+      ["难度 / 模式", (rec.Difficulty || "—") + " · " + (rec.Mode || "—")],
+      ["开始时间", fmtTime(rec.StartedAt)],
+      ["结束时间", rec.EndedAt ? fmtTime(rec.EndedAt) : "—"],
+      ["用时", rec.Elapsed > 0 ? fmtDur(rec.Elapsed) : "—"],
+      ["结果", rec.Extracted ? "撤离成功" : (rec.Status === "live" ? "进行中" : "未撤离")],
+      ["击杀", String(rec.Kills || 0)],
+      ["战利品估值", money(rec.LootValue)],
+      ["安全箱价值", money(rec.SafeValue)],
+      ["上报画面帧数", String(rec.FrameCount || 0)],
+      ["最近帧时间", fmtTime(rec.LastFrameAt)],
+      ["客户端版本", rec.ClientVersion || "—"]
+    ];
+    $("recFields").innerHTML = fields.map(f => '<div class="f"><div class="k">'+esc(f[0])+'</div><div class="v">'+esc(f[1])+'</div></div>').join("");
+    $("recReason").textContent = rec.EndReason ? ("结束原因：" + rec.EndReason) : "";
+  }
+
+  function renderLive(live, rec){
+    state.live = live;
+    const now = Math.floor(Date.now() / 1000);
+    const online = !!(live && live.Live && rec && rec.Status === "live" && (now - Number(live.At || 0) <= 25));
+    if (live && live.Image) {
+      if (live.Seq !== state.lastSeq || state.lastSeq < 0) {
+        state.lastSeq = live.Seq;
+        $("liveImg").src = "data:" + (live.Mime || "image/jpeg") + ";base64," + live.Image;
+        $("liveImg").style.display = "block";
+        $("screenEmpty").style.display = "none";
+      }
+      $("frameInfo").textContent = "帧号 " + live.Seq + " · " + (live.Width || "?") + "×" + (live.Height || "?");
+      $("frameTime").textContent = "画面时间 " + fmtTime(live.At);
+    } else {
+      $("liveImg").style.display = "none";
+      $("screenEmpty").style.display = "block";
+      $("screenEmpty").textContent = "该局暂未收到画面帧（可能仍在加载中，或客户端尚未完成上报）。";
+      $("frameInfo").textContent = "帧号 — · —";
+      $("frameTime").textContent = "最近更新 —";
+    }
+    $("liveBadge").textContent = online ? ("实时 · " + (rec.Player || "玩家")) : (rec && rec.Status === "live" ? "已离线/等待新帧" : "对局已结束");
+    $("liveBadge").className = "livebadge" + (online ? " on" : "");
+  }
+
+  async function queryCode(code, silent){
+    code = String(code || "").trim().toUpperCase().replace(/[-\s]/g, "");
+    if (!/^[A-Z0-9]{15}$/.test(code)) { if (!silent) setMsg($("searchMsg"), "请输入 15 位字母数字混合特征码", true); return; }
+    if (state.querying) return;
+    state.querying = true;
+    if (!silent) setMsg($("searchMsg"), "正在查询 " + code + " …");
+    try {
+      const out = await callCloud("RaidAdminQuery", {code});
+      state.code = code;
+      const rec = out.recordJson ? JSON.parse(out.recordJson) : null;
+      const live = out.liveJson ? JSON.parse(out.liveJson) : null;
+      if (!state.record || state.record.Code !== code) resetLive();
+      renderRecord(rec);
+      renderLive(live, rec);
+      setMsg($("searchMsg"), "已找到对局 " + code + " · 状态：" + statusText(rec && rec.Status));
+      if (rec && rec.Status === "live") startPolling(); else stopPolling();
+    } catch (e) {
+      if (!silent) setMsg($("searchMsg"), e.message || "查询失败", true);
+    } finally { state.querying = false; }
+  }
+
+  function startPolling(){
+    stopPolling();
+    state.pollTimer = setInterval(async () => {
+      if (!state.code || state.querying) return;
+      let out;
+      try { out = await callCloud("RaidAdminQuery", {code: state.code}); }
+      catch (e) { setMsg($("searchMsg"), "实时刷新失败：" + (e.message || e), true); return; }
+      const rec = out.recordJson ? JSON.parse(out.recordJson) : null;
+      const live = out.liveJson ? JSON.parse(out.liveJson) : null;
+      renderRecord(rec);
+      renderLive(live, rec);
+      if (!rec || rec.Status !== "live") stopPolling();
+    }, 1000);
+  }
+
+  async function loadRecent(){
+    setMsg($("searchMsg"), "正在加载最近对局…");
+    try {
+      const out = await callCloud("RaidAdminRecent", {limit: "40"});
+      const idx = out.indexJson ? JSON.parse(out.indexJson) : {Items: []};
+      const items = idx.Items || [];
+      if (!items.length) { $("recentBox").innerHTML = '<div class="hint">暂无对局记录。部署一局行动后会自动登记特征码。</div>'; setMsg($("searchMsg"), "暂无对局记录"); return; }
+      $("recentBox").innerHTML = items.map(it => {
+        const st = (it.Status || "").toLowerCase();
+        return '<div class="ritem" data-code="'+esc(it.Code)+'">'
+          + '<span class="c">'+esc(it.Code)+'</span>'
+          + '<span class="s-'+esc(st)+'">'+esc(statusText(it.Status))+'</span>'
+          + '<span>'+esc(it.Player || "—")+' · '+esc(it.Map || "—")+' · 击杀 '+esc(it.Kills ?? 0)+' · '+esc(money(it.LootValue))+'</span>'
+          + '<span style="color:#7f9284">'+esc(fmtTime(it.StartedAt))+'</span></div>';
+      }).join("");
+      $("recentBox").querySelectorAll(".ritem").forEach(el => el.addEventListener("click", () => {
+        const c = el.getAttribute("data-code"); $("codeInput").value = c; stopPolling(); state.code = c; state.record = null; resetLive(); queryCode(c, false);
+      }));
+      setMsg($("searchMsg"), "已加载 " + items.length + " 局最近记录，点击任意一行查询。");
+    } catch (e) { setMsg($("searchMsg"), e.message || "加载失败", true); }
+  }
+
+  $("loginBtn").addEventListener("click", async () => {
+    const u = $("username").value.trim(), p = $("password").value;
+    if (!u || !p) { setMsg($("loginMsg"), "请输入管理员账号和密码", true); return; }
+    $("loginBtn").disabled = true; setMsg($("loginMsg"), "正在登录…");
+    try {
+      const s = await login(u, p);
+      state.username = u; state.password = p; state.token = s.token; state.tokenExpires = s.expires;
+      setMsg($("loginMsg"), "");
+      showApp(true);
+      setMsg($("searchMsg"), "登录成功，可输入特征码查询或点击「最近对局」。");
+      loadRecent();
+    } catch (e) {
+      setMsg($("loginMsg"), e.message || "登录失败", true);
+    } finally { $("loginBtn").disabled = false; }
+  });
+  $("password").addEventListener("keydown", e => { if (e.key === "Enter") $("loginBtn").click(); });
+  $("username").addEventListener("keydown", e => { if (e.key === "Enter") $("password").focus(); });
+
+  $("searchBtn").addEventListener("click", () => {
+    stopPolling(); state.code = ""; state.record = null; resetLive(); $("recordBox").classList.add("hidden"); $("recordEmpty").classList.remove("hidden");
+    queryCode($("codeInput").value, false);
+  });
+  $("codeInput").addEventListener("keydown", e => { if (e.key === "Enter") $("searchBtn").click(); });
+  $("recentBtn").addEventListener("click", loadRecent);
+  $("logoutBtn").addEventListener("click", () => {
+    stopPolling(); state.token = ""; state.password = ""; state.username = ""; state.record = null; state.live = null; state.code = "";
+    $("password").value = ""; showApp(false); resetLive(); setMsg($("loginMsg"), "已退出登录");
+  });
+})();
+</script>
+</body>
+</html>

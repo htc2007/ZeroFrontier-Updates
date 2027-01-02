@@ -1,11 +1,11 @@
 {
-  "versionCode": 20902,
-  "versionName": "2.9.2",
+  "versionCode": 20904,
+  "versionName": "2.9.4",
   "force": false,
-  "notes": "【本次更新 · v2.9.2】\n· 修复「苏州幼专 · 校园行动」大量建筑模型穿模/错位/显示异常：楼宇室内、门洞与碰撞改为实时读取官方 CAD 校园布局，与 53 栋精细外壳逐一对齐\n· 新增馥园北排/南排两栋楼宇的室内与碰撞，移除已取消的馨园C7/EAST_B3旧碰撞，楼板边缘内收避免与外壳共面闪烁\n· 同步修复电脑端与安卓端校园地图加载与建筑碰撞\n· 修正自动更新安装包的程序集嵌入，保持新号初始资金 50 万零界币、服务端唯一账本与 ZF Shroud 加固",
-  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.2/ZeroFrontier_Setup_2.9.2.exe",
-  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.2/ZeroFrontier_2.9.2.apk",
-  "windowsSha256": "10c3c8ca1d163518b11e9030f125e46ebc85abb8c766cf64d842246292bdbcad",
-  "androidSha256": "3bd49fd562981365d26271c77af9e10bcc88a0afc1bcbbae4b84b804439b13ba",
-  "publishedAt": 1798546418
+  "notes": "【本次更新 · v2.9.4】\n· 「苏州幼专 · 校园行动」53 栋建筑外壳逐栋修复：门洞真实开进外壳、室内回看不再透出室外、去除相邻楼体重叠与穿模、楼内墙体改为不透明\n· 每局行动新增 15 位字母数字混合对局特征码并显示在局内左下角；电脑端与安卓端部署行动时自动生成并上报对局记录与实时画面\n· 超级管理员后台新增「对局」页，可按特征码检索对局记录、最近对局与实时对局画面；同步上线网页版对局检索后台\n· 修复安卓端弱网下登录长时间卡在「正在同步 Unity Cloud 云存档」的问题，云存档目录查询超时后自动放行",
+  "windowsUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.4/ZeroFrontier_Setup_2.9.4.exe",
+  "androidUrl": "https://ghfast.top/https://github.com/htc2007/ZeroFrontier-Updates/releases/download/v2.9.4/ZeroFrontier_2.9.4.apk",
+  "windowsSha256": "366692897c6492fed9216f44f7f340bd0a30b3e6a3c7183dd9da902c28092a63",
+  "androidSha256": "7706605a49dd9cf0fd3a92e9655b5dde7198430522c9341dbf7e8fb5d624e94b",
+  "publishedAt": 1798889394
 }
